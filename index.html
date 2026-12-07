@@ -2,784 +2,467 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
-  <title>Tyrone Dunn: websites for local businesses in Milwaukee</title>
-  <meta name="description" content="Tyrone Dunn builds custom websites for local businesses in Milwaukee: $80 one-time build, optional $15/month updates and management, free sample site first. Six live sites, owner-managed booking, and Blender and Roblox 3D work.">
-  <meta name="theme-color" content="#e3dfd6">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Tyrone Dunn: websites, 3D and games, Milwaukee</title>
+  <meta name="description" content="Tyrone Dunn designs and codes websites that Milwaukee businesses run every day, and makes 3D art for his Roblox game Lumen. Marquette '30, open to internships.">
+  <meta name="theme-color" content="#0c0c0b">
   <link rel="canonical" href="https://tdunndev.vercel.app/">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://tdunndev.vercel.app/">
-  <meta property="og:title" content="Tyrone Dunn: websites for local businesses">
-  <meta property="og:description" content="Custom websites for local businesses. $80 build, optional $15/month management, free sample first. Milwaukee, WI.">
-  <meta property="og:image" content="https://tdunndev.vercel.app/og-image.jpg">
+  <meta property="og:title" content="Tyrone Dunn: websites, 3D and games">
+  <meta property="og:description" content="Five live sites for real Milwaukee businesses, 3D work in Blender and Roblox. Open to internships.">
+  <meta property="og:image" content="https://tdunndev.vercel.app/og-card.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Tyrone Dunn logo with the line: Websites for local businesses. $80 to build.">
+  <meta property="og:image:alt" content="Tyrone Dunn. Websites, 3D and games. Milwaukee.">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="favicon.ico" sizes="32x32">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
-  <link rel="preload" href="fonts/archivo-var.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="img/cover-live-poster.webp" as="image" type="image/webp" fetchpriority="high">
-  <link rel="preload" href="film/manifest.json" as="fetch" crossorigin>
-  <link rel="stylesheet" href="style.css">
-  <!-- html.js arms the motion styles. html.intro plays the loader on every load
-       (skipped when the visitor turns motion off in the footer). If script.js never reports in, drop back to the plain page. -->
-  <script>(function(d){d.classList.add('js');var rm=false;try{rm=localStorage.getItem('td-motion')==='off';}catch(e){}
-  window.__tdReduce=rm;if(rm)d.classList.add('rm');
-  if(!rm){d.classList.add('intro');if('scrollRestoration' in history)history.scrollRestoration='manual';window.scrollTo(0,0);}
-  setTimeout(function(){if(!window.__tdReady)d.classList.remove('js','intro');},3000);})(document.documentElement);</script>
+  <link rel="preload" href="fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <style>html{background:#0c0c0b;color:#efeae0}</style>
+  <link rel="stylesheet" href="app.css">
+  <script>(function(d){d.classList.add('js');var s=false;try{s=localStorage.getItem('td-motion')==='off'}catch(e){}if(s||matchMedia('(prefers-reduced-motion: reduce)').matches)d.classList.add('still');else if(!location.hash){try{if(!sessionStorage.getItem('td-intro')){sessionStorage.setItem('td-intro','1');d.classList.add('opening');}}catch(e){}}setTimeout(function(){if(!window.__td)d.classList.remove('js','opening')},2500);})(document.documentElement);</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Tyrone Dunn","url":"https://tdunndev.vercel.app/","email":"mailto:tyrone.dunn8855@gmail.com","jobTitle":"Web developer and 3D artist","address":{"@type":"PostalAddress","addressLocality":"Milwaukee","addressRegion":"WI","addressCountry":"US"},"affiliation":"Marquette University","sameAs":["https://instagram.com/hermesblankets","https://github.com/tyronedunn8855"]}</script>
 </head>
 <body>
-
-  <!-- One icon set, one 1.75 stroke -->
-  <svg width="0" height="0" class="sprite" aria-hidden="true" focusable="false">
-    <symbol id="i-out" viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square"/></symbol>
-    <symbol id="i-left" viewBox="0 0 24 24"><path d="M19 12H5m6-6-6 6 6 6" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square"/></symbol>
-    <symbol id="i-right" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square"/></symbol>
-    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square"/></symbol>
-    <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 5v14m-6-6 6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square"/></symbol>
-    <symbol id="td" viewBox="0 0 100 100"><circle cx="50" cy="50" r="38" fill="none" stroke="currentColor" stroke-width="7"/><path fill="currentColor" d="M46.5 0h7v12h-7zM46.5 88h7v12h-7zM0 46.5h12v7H0zM88 46.5h12v7H88z"/><path fill="currentColor" fill-rule="evenodd" d="M25 31H56A19 19 0 0 1 56 69H41V41H25ZM52 41V59H56A9 9 0 0 0 56 41Z"/></symbol>
+  <div class="curtain" aria-hidden="true">
+    <div class="curtain-in">
+      <span class="curtain-orb"></span>
+      <p class="curtain-name">Tyrone Dunn</p>
+      <div class="curtain-bar"><span></span></div>
+      <p class="curtain-pct"><span>0</span>%</p>
+    </div>
+  </div>
+  <div class="progress" aria-hidden="true"></div>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-out" viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-doc" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8zM14 3v5h5M9 13h6M9 17h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><path d="M4 6h16v12H4zM4 7l8 6 8-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-left" viewBox="0 0 24 24"><path d="M19 12H5m6-6-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
   </svg>
 
-  <a href="#work" class="skip-link">Skip to content</a>
+  <a class="skip" href="#work">Skip to the work</a>
+  <div class="lamp" aria-hidden="true"></div>
 
-  <!-- First-visit loader (once per session, never under reduced motion). The TD mark's three ink plates
-       slide into register as the cover film, poster and fonts actually load; the rule shows that progress.
-       Then an ink sheet passes over and lifts off the cover. Any key, tap or the Skip button ends it. -->
-  <div id="loader" aria-hidden="true">
-    <div class="ld-inner">
-      <div class="ld-mark">
-        <svg class="ld-plate ld-p1" viewBox="0 0 100 100"><use href="#td"/></svg>
-        <svg class="ld-plate ld-p2" viewBox="0 0 100 100"><use href="#td"/></svg>
-        <svg class="ld-plate ld-p3" viewBox="0 0 100 100"><use href="#td"/></svg>
-      </div>
-      <p class="ld-name"><span>Tyrone Dunn</span></p>
-      <span class="ld-rule"><i></i></span>
-    </div>
-    <div class="ld-sheet"><svg class="ld-sheet-mark" viewBox="0 0 100 100"><use href="#td"/></svg></div>
-    <button type="button" class="ld-skip" tabindex="-1">Skip intro</button>
-  </div>
-
-  <!-- Page wipe for long in-page jumps: an ink sheet passes over while the page moves underneath -->
-  <div id="wipe" aria-hidden="true"><svg class="wipe-mark" viewBox="0 0 100 100"><use href="#td"/></svg></div>
-
-  <header id="masthead">
-    <a href="#top" class="mh-mark" aria-label="Tyrone Dunn, back to top">
-      <svg class="td-mark" viewBox="0 0 100 100" aria-hidden="true"><use href="#td"/></svg>
-      <span>Tyrone Dunn</span>
-    </a>
-    <nav class="mh-nav" aria-label="Sections">
+  <header class="bar">
+    <a class="mark" href="#top" aria-label="Tyrone Dunn, back to top"><i aria-hidden="true"></i><span>Tyrone Dunn</span></a>
+    <nav class="nav" aria-label="Sections">
       <a href="#work">Work</a>
-      <a href="#features">Features</a>
-      <a href="#owners">Owners</a>
-      <a href="#rates">Rates</a>
-      <a href="#plates">3D</a>
-      <a href="#origin">About</a>
-      <a href="#connect">Contact</a>
+      <a href="#behind">Owner tools</a>
+      <a href="#three-d">3D</a>
+      <a href="#about">About</a>
+      <a href="websites">$80 websites</a>
     </nav>
-    <a href="#connect" class="btn btn-ink btn-sm mh-cta" data-subject="Website for my business">Get a free sample</a>
-    <button id="hamburger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span></button>
+    <div class="keep">
+      <a class="btn" href="Tyrone_Dunn_Resume.pdf" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-doc"/></svg>Resume</a>
+      <a class="btn btn-lit" href="mailto:tyrone.dunn8855@gmail.com"><svg aria-hidden="true"><use href="#i-mail"/></svg>Email</a>
+    </div>
   </header>
 
-  <div id="mobile-menu" aria-label="Sections">
-    <nav class="mm-links" aria-label="Sections">
-      <a href="#work">Work</a>
-      <a href="#features">Features</a>
-      <a href="#owners">Owners</a>
-      <a href="#rates">Rates</a>
-      <a href="#plates">3D</a>
-      <a href="#origin">About</a>
-      <a href="#connect">Contact</a>
-    </nav>
-    <a href="#connect" class="btn btn-ink mm-cta" data-subject="Website for my business">Get a free sample</a>
-    <p class="mm-note">$80 to build. Free sample site first.</p>
-  </div>
-
   <main id="top">
-
-    <!-- ═══ Cover ═══ -->
-    <section id="cover" aria-labelledby="cover-title">
-      <!-- Scroll film (rendered with the Remotion motion kit, composition HeroScrub). script.js turns it on only
-           with GSAP, no reduced motion and a 2D canvas. Frames are transparent WebP plates of the Blender model
-           drawn on the canvas as you scroll; the words around them are these HTML layers, timed to the same
-           cues (film/manifest.json). The first and last frames are the live model's resting pose, so the film
-           takes over from the live 3D figure and hands back to it. Without it, the cover below is unchanged. -->
-      <div class="film" aria-hidden="true">
-        <div class="film-back"><p class="fb-price"><span>$80</span></p></div>
-        <canvas class="film-canvas"></canvas>
-        <div class="film-front">
-          <p class="ff-line">Websites for local businesses.</p>
-          <p class="ff-note"><b>$80</b> to build. Free sample first.</p>
+    <!-- ═══ Hero ═══ -->
+    <section class="hero wrap" data-orb aria-labelledby="hero-name">
+      <ul class="kicker">
+        <li class="live">Open to internships</li>
+        <li>Digital Media + CS minor, Marquette '30</li>
+        <li>Milwaukee, WI</li>
+      </ul>
+      <h1 class="hero-name" id="hero-name"><span><i>Tyrone</i></span><span><i>Dunn</i></span></h1>
+      <div class="hero-row">
+        <p class="hero-say rv">I design and code websites that <b>real Milwaukee businesses</b> run every day, and make 3D art for my Roblox game, Lumen.</p>
+        <div class="hero-act rv" style="--d:1">
+          <a class="btn btn-lit btn-lg" href="#work">See the work</a>
+          <a class="btn btn-lg" href="#reach">Get in touch</a>
         </div>
-        <div class="film-rail"><i></i></div>
       </div>
-      <h1 class="nameplate" id="cover-title"><span class="np-line"><span class="np-word">Tyrone</span></span> <span class="np-line"><span class="np-word">Dunn</span></span></h1>
+      <a class="intern rv" style="--d:2" href="Tyrone_Dunn_Resume.pdf" target="_blank" rel="noopener">
+        <div><b>Hiring interns? Here is my resume.</b><span>One page, PDF. Web, software or 3D roles.</span></div>
+        <span class="go" aria-hidden="true"><svg><use href="#i-arrow"/></svg></span>
+      </a>
 
-      <div class="cover-body">
-        <div class="cover-lead">
-          <p class="cover-line">Websites for local businesses. <b>$80</b> to build.</p>
-          <p class="cover-desc">Designed and coded from scratch, made for phones first. I build you a free sample site, and you decide after you see it.</p>
-          <div class="cover-actions">
-            <a class="btn btn-ink" href="#connect" data-subject="Website for my business">Get a free sample</a>
-            <a class="btn btn-line" href="#work">See 6 live sites</a>
-          </div>
+      <!-- Curved reel: the five live sites as they look on a phone today (captured 2026-12-07). Drag to spin. -->
+      <div class="reel-wrap">
+        <div class="reel" aria-label="Five live sites">
+          <div class="reel-tilt"><ul class="reel-ring">
+          <li class="reel-card"><a href="#essence" draggable="false"><div class="phone"><img draggable="false" src="img/sites/essence-mobile.webp" srcset="img/sites/essence-mobile-260.webp 260w, img/sites/essence-mobile.webp 520w" sizes="(max-width: 760px) 52vw, 240px" width="520" height="1125" alt="Essence of Childcare University on a phone" fetchpriority="high"><span class="sheen" aria-hidden="true"></span></div><span class="cap"><b>Essence</b><span>Childcare center</span></span></a></li>
+          <li class="reel-card"><a href="#dawgcity" draggable="false"><div class="phone"><img draggable="false" src="img/sites/dawgcity-mobile.webp" srcset="img/sites/dawgcity-mobile-260.webp 260w, img/sites/dawgcity-mobile.webp 520w" sizes="(max-width: 760px) 52vw, 240px" width="520" height="1125" alt="Dawg City on a phone"><span class="sheen" aria-hidden="true"></span></div><span class="cap"><b>Dawg City</b><span>Hot dog stand</span></span></a></li>
+          <li class="reel-card"><a href="#kendidit" draggable="false"><div class="phone"><img draggable="false" src="img/sites/kenya-mobile.webp" srcset="img/sites/kenya-mobile-260.webp 260w, img/sites/kenya-mobile.webp 520w" sizes="(max-width: 760px) 52vw, 240px" width="520" height="1125" alt="ken.didit on a phone"><span class="sheen" aria-hidden="true"></span></div><span class="cap"><b>ken.didit</b><span>Braids and locs</span></span></a></li>
+          <li class="reel-card"><a href="#marlatrice" draggable="false"><div class="phone"><img draggable="false" src="img/sites/mariah-mobile.webp" srcset="img/sites/mariah-mobile-260.webp 260w, img/sites/mariah-mobile.webp 520w" sizes="(max-width: 760px) 52vw, 240px" width="520" height="1125" alt="Mar Latrice Styles on a phone"><span class="sheen" aria-hidden="true"></span></div><span class="cap"><b>Mar Latrice</b><span>Hair salon</span></span></a></li>
+          <li class="reel-card"><a href="#hiddengems" draggable="false"><div class="phone"><img draggable="false" src="img/sites/hiddengems-mobile.webp" srcset="img/sites/hiddengems-mobile-260.webp 260w, img/sites/hiddengems-mobile.webp 520w" sizes="(max-width: 760px) 52vw, 240px" width="520" height="1125" alt="Hidden Gems on a phone"><span class="sheen" aria-hidden="true"></span></div><span class="cap"><b>Hidden Gems</b><span>My city guide app</span></span></a></li>
+          </ul></div>
         </div>
-
-        <!-- Cover star: the poster is a still of the live model, placed exactly where the canvas draws,
-             so the first paint matches the 3D. hero3d.js fades the live canvas in over it. -->
-        <figure class="cover-star" data-state="poster">
-          <div class="star-stage">
-            <img class="star-poster" src="img/cover-live-poster.webp" width="1685" height="1960" alt="Blender render of Ty's Roblox-style caped hero figure" fetchpriority="high">
-            <canvas class="star-3d" aria-hidden="true"></canvas>
-            <button class="star-hit" type="button" aria-label="Make the 3D hero spin and strike a pose"></button>
-          </div>
-          <figcaption><span class="cap-poster">Rendered in Blender</span><span class="cap-live">Live 3D, built in Blender. Click him.</span></figcaption>
-        </figure>
-      </div>
-      <p class="scroll-cue" aria-hidden="true">Scroll to play<i></i></p>
-    </section>
-
-    <!-- ═══ Sketch to live (2026-10-14) ═══
-         Pinned scroll scene: the wireframe of a real client site draws in, the finished site fades in over it,
-         the giant word behind swaps SKETCH for LIVE, then the window grows to fill the screen and hands off to Work.
-         Without motion it is a still: the finished site in its window, word LIVE. -->
-    <section id="sketch" class="sk" aria-labelledby="sk-title">
-      <div class="sk-pin">
-        <p class="sk-word" aria-hidden="true"><span class="sk-w1">Sketch</span><span class="sk-w2">Live</span></p>
-        <figure class="sk-win">
-          <div class="dev-bar sk-bar" aria-hidden="true"><i></i><i></i><i></i><span>kendidit.vercel.app</span></div>
-          <div class="sk-screen">
-            <svg class="sk-wire" viewBox="0 0 1200 750" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path pathLength="1" d="M0 56H1200"/>
-  <rect pathLength="1" x="107" y="18" width="86" height="22" rx="2"/><path pathLength="1" d="M203 32H275"/>
-  <path pathLength="1" d="M729 29H765M788 29H840M863 29H898M921 29H969"/>
-  <rect pathLength="1" x="1003" y="11" width="90" height="34" rx="17"/>
-  <path pathLength="1" d="M107 114H160M170 114H370"/>
-  <rect pathLength="1" x="107" y="148" width="486" height="52" rx="3"/>
-  <rect pathLength="1" x="107" y="216" width="410" height="52" rx="3"/>
-  <rect pathLength="1" x="107" y="284" width="306" height="52" rx="3"/>
-  <path pathLength="1" d="M107 371H513M107 396H511M107 421H480M107 444H166"/>
-  <rect pathLength="1" x="107" y="480" width="198" height="42" rx="21"/><path pathLength="1" d="M327 509H466"/>
-  <path pathLength="1" d="M107 573H209M107 589H573M107 631H573M107 672H573M107 713H573M342 589V713"/>
-  <path pathLength="1" d="M107 610H164M266 610H328M352 610H390M511 610H573M107 652H166M272 652H328M352 652H443M517 652H573M107 693H186M272 693H328M352 693H421M517 693H573"/>
-  <path pathLength="1" d="M723 103L731 111L723 119L731 127L723 135L731 143L723 151L731 159L723 167L731 175L723 183L731 191L723 199L731 207L723 215L731 223L723 231L731 239L723 247L731 255L723 263L731 271L723 279L731 287L723 295L731 303L723 311L731 319L723 327L731 335L723 343L731 351L723 359L731 367L723 375L731 383L723 391L731 399L723 407L731 415L723 423L731 431L723 439L731 447L723 455L731 463L723 471L731 479L723 487L731 495L723 503L731 511L723 519L731 527L723 535L731 543L723 551L731 559L723 567L731 575L723 583L731 591L723 599L731 607L723 615L731 623L723 631L731 639L723 647L731 655L723 663L731 671L723 679L731 687L723 695L731 703L723 711"/>
-  <rect pathLength="1" x="743" y="103" width="350" height="587" rx="6"/><path pathLength="1" d="M743 103L1093 690M1093 103L743 690"/>
-  <path pathLength="1" d="M743 708H777M1003 708H1093"/></svg>
-            <img class="sk-live" src="img/sites/kenya-desktop.webp" width="1200" height="750" alt="The finished ken.didit front page: headline, booking button, starting prices and a photo of Kenya" loading="lazy">
-          </div>
-        </figure>
-        <h2 class="sk-line" id="sk-title">Every site starts as a sketch. Then it becomes the thing your customers use every day.</h2>
-      </div>
-    </section>
-
-    <!-- ═══ Work ═══
-         Wide screens with motion: script.js pins .reel and slides the track sideways as you scroll (one pin).
-         Everywhere else the track is a native swipe carousel with buttons, so nothing pins and nothing traps the scroll. -->
-    <section id="work" class="sec" aria-labelledby="work-title">
-      <div class="reel" data-carousel>
-        <header class="reel-head wrap">
-          <h2 class="sec-title" id="work-title">Six sites, all live</h2>
-          <p class="sec-intro">Four Milwaukee-area businesses and two of my own projects. Each one shows what the site does, what the owner runs, and what I handle on the monthly plan.</p>
-          <div class="reel-ctrl">
-            <p class="reel-count" aria-live="polite"><span class="rc-now">1</span> / <span class="rc-all">7</span></p>
-            <button type="button" class="car-btn" data-dir="-1" aria-label="Previous site"><svg aria-hidden="true"><use href="#i-left"/></svg></button>
-            <button type="button" class="car-btn" data-dir="1" aria-label="Next site"><svg aria-hidden="true"><use href="#i-right"/></svg></button>
-          </div>
-          <div class="reel-rail" aria-hidden="true"><i></i></div>
-        </header>
-        <div class="reel-view" role="region" aria-roledescription="carousel" aria-label="Live sites">
-          <div class="reel-track">
-        <article class="site panel" id="site-essence" style="--plate:#2b3370; --plate-fg:#f7f3ea;" aria-labelledby="n-essence" aria-roledescription="slide">
-          <div class="site-stage">
-            <div class="devices" data-view="front">
-              <span class="plate-bg" aria-hidden="true"></span>
-              <figure class="dev-desk">
-                <div class="dev-bar" aria-hidden="true"><i></i><i></i><i></i><span>essencechildcare.com</span></div>
-                <div class="dev-screen">
-                  <img class="v-front" src="img/sites/essence-desktop.webp" width="1200" height="750" alt="Essence homepage with tilted polaroid photos and arch-shaped classroom cards" loading="lazy">
-                  <img class="v-inside" src="img/sites/essence-mid.webp" width="1200" height="750" alt="Essence section 'Care built around real families' with a photo bento and info cards" loading="lazy">
-                </div>
-              </figure>
-              <figure class="dev-phone"><img src="img/sites/essence-mobile.webp" width="520" height="1125" alt="Essence homepage on a phone with the sticky Call, Tour and Enroll bar" loading="lazy"><video class="dev-vid" data-src="video/essence" muted playsinline loop preload="none" aria-hidden="true" tabindex="-1"></video></figure>
-            </div>
-            <div class="view-tabs" role="group" aria-label="Desktop view for Essence of Childcare University"><button type="button" aria-pressed="true" data-view="front">Front page</button><button type="button" aria-pressed="false" data-view="inside">Inside</button></div>
-          </div>
-          <div class="site-body">
-            <header class="site-head">
-              <h3 class="site-name" id="n-essence">Essence of Childcare University</h3>
-              <p class="site-kind">Client · Licensed childcare center, Milwaukee</p>
-              <p class="site-meta"><a class="visit" href="https://www.essencechildcare.com" target="_blank" rel="noopener">Open essencechildcare.com <svg aria-hidden="true"><use href="#i-out"/></svg></a><span class="site-upd">Updated <time datetime="2026-10-11">Oct 11, 2026</time></span></p>
-            </header>
-            <p class="site-what">A licensed childcare center in Milwaukee, open from 6 AM to midnight. The site answers what parents ask before they call: rooms, tuition, meals, rides and how to enroll.</p>
-            <div class="tabs" data-tabs>
-              <div class="tab-list" role="tablist" aria-label="Essence of Childcare University details"><button type="button" role="tab" id="essence-t0" aria-controls="essence-p0" aria-selected="true">Features</button><button type="button" role="tab" id="essence-t1" aria-controls="essence-p1" aria-selected="false" tabindex="-1">For the owner</button><button type="button" role="tab" id="essence-t2" aria-controls="essence-p2" aria-selected="false" tabindex="-1">$15 plan</button></div>
-              <div class="tab-panel" role="tabpanel" id="essence-p0" aria-labelledby="essence-t0" tabindex="0"><ul class="site-feats"><li>An hours bar for the 6 AM to 12 AM window, plus an open-now status in Milwaukee time.</li><li>A Call, Tour and Enroll bar on phones, a page jump bar and automatic dark mode.</li><li>Enrollment, job and tour forms that land in the center's staff console, with error checks and spam protection.</li><li>A rainbow loader, a color wipe between pages and a headline that arrives word by word.</li><li>Eleven pages, from Programs and Tuition to Transportation and Careers.</li><li>A color for every classroom, Infant to School-Age, and a meal strip for the food program.</li><li>27 real photos with filters and a full-size viewer you work with the keyboard.</li><li>11 parent forms, plus a QR code to the center's shared Drive folder.</li></ul></div><div class="tab-panel" role="tabpanel" id="essence-p1" aria-labelledby="essence-t1" tabindex="0" hidden><p><b>She runs:</b> a staff console at /console with the roster, staff shifts, a month calendar and a lead inbox. Website forms arrive there on their own.</p><p><b>Parent documents:</b> they live in the center's shared Google Drive folder, and the QR code on the site always opens the current files.</p><p><b>New families:</b> parents compare centers at night. Tuition, hours and the tour form are one tap away on any phone.</p><p><b>Time saved:</b> the fees table, transportation prices and parent FAQ answer common questions before anyone picks up the phone.</p></div><div class="tab-panel" role="tabpanel" id="essence-p2" aria-labelledby="essence-t2" tabindex="0" hidden><p>I make every change for her: new photos, her own wording on any card, new programs, fees or pages.</p><p><b>Recent updates:</b> her wording on three cards, nine new photos, a Transportation page, and a speed pass to cut the first load on phones from about 5.6 MB to 0.5 MB.</p><p><b>Latest:</b> the forms now send to her console, which got a full redesign with a Today screen, a month calendar and printable sign-in sheets. The site now shares from her own domain, essencechildcare.com.</p></div>
-            </div>
-          </div>
-        </article>
-        <article class="site panel site-flip" id="site-dawgcity" style="--plate:#b4231a; --plate-fg:#fff6e8;" aria-labelledby="n-dawgcity" aria-roledescription="slide">
-          <div class="site-stage">
-            <div class="devices" data-view="front">
-              <span class="plate-bg" aria-hidden="true"></span>
-              <figure class="dev-desk">
-                <div class="dev-bar" aria-hidden="true"><i></i><i></i><i></i><span>dawgcity.vercel.app</span></div>
-                <div class="dev-screen">
-                  <img class="v-front" src="img/sites/dawgcity-desktop.webp" width="1200" height="750" alt="Dawg City homepage: 'The specialty dawg of Milwaukee' over a hot dog photo" loading="lazy">
-                  <img class="v-inside" src="img/sites/dawgcity-mid.webp" width="1200" height="750" alt="Dawg City signature dawgs: Boss Hogg, Hickory, Slaw and Chili Cheese cards" loading="lazy">
-                </div>
-              </figure>
-              <figure class="dev-phone"><img src="img/sites/dawgcity-mobile.webp" width="520" height="1125" alt="Dawg City homepage on a phone" loading="lazy"><video class="dev-vid" data-src="video/dawgcity" muted playsinline loop preload="none" aria-hidden="true" tabindex="-1"></video></figure>
-            </div>
-            <div class="view-tabs" role="group" aria-label="Desktop view for Dawg City"><button type="button" aria-pressed="true" data-view="front">Front page</button><button type="button" aria-pressed="false" data-view="inside">Inside</button></div>
-          </div>
-          <div class="site-body">
-            <header class="site-head">
-              <h3 class="site-name" id="n-dawgcity">Dawg City</h3>
-              <p class="site-kind">Client · Mr. Ken's hot dog stand, 3rd Street Market Hall</p>
-              <p class="site-meta"><a class="visit" href="https://dawgcity.vercel.app" target="_blank" rel="noopener">Open dawgcity.vercel.app <svg aria-hidden="true"><use href="#i-out"/></svg></a><span class="site-upd">Updated <time datetime="2026-10-10">Oct 10, 2026</time></span></p>
-            </header>
-            <p class="site-what">A specialty hot dog stand inside 3rd Street Market Hall in Milwaukee. The site sells the food first: big photos, the full menu and two buttons to order.</p>
-            <div class="tabs" data-tabs>
-              <div class="tab-list" role="tablist" aria-label="Dawg City details"><button type="button" role="tab" id="dawgcity-t0" aria-controls="dawgcity-p0" aria-selected="true">Features</button><button type="button" role="tab" id="dawgcity-t1" aria-controls="dawgcity-p1" aria-selected="false" tabindex="-1">For the owner</button><button type="button" role="tab" id="dawgcity-t2" aria-controls="dawgcity-p2" aria-selected="false" tabindex="-1">$15 plan</button></div>
-              <div class="tab-panel" role="tabpanel" id="dawgcity-p0" aria-labelledby="dawgcity-t0" tabindex="0"><ul class="site-feats"><li>A live open or closed badge from the stand's real hours, in Milwaukee time, with today highlighted.</li><li>A 39-item menu in tabs, with prices matched to the live ordering page.</li><li>Order Pickup opens me&amp;u. Get Delivery opens DoorDash.</li><li>A fixed Pickup, Delivery and Directions bar on phones.</li><li>A map of the West Hall spot, with an address card if the map fails to load.</li><li>A counting loader, a letter-by-letter headline, tilt cards and a sideways photo reel.</li></ul></div><div class="tab-panel" role="tabpanel" id="dawgcity-p1" aria-labelledby="dawgcity-t1" tabindex="0" hidden><p><b>He runs:</b> online orders and item availability, in the me&amp;u and DoorDash accounts he already uses.</p><p><b>New customers:</b> someone searching on a phone sees open or closed, the menu and an order button within one screen.</p><p><b>Time saved:</b> menu prices match live ordering, so the counter and the site never disagree on a price.</p></div><div class="tab-panel" role="tabpanel" id="dawgcity-p2" aria-labelledby="dawgcity-t2" tabindex="0" hidden><p>Menu items, prices and hours live in the site code, so I change them for him. Text me a new price, a new dawg or holiday hours and I push the update.</p><p><b>Recent updates:</b> Chili Cheese on the signature cards, perch as a +$3.50 add-on, and a phone pass with lighter photos and a fixed order bar.</p></div>
-            </div>
-          </div>
-        </article>
-        <article class="site panel" id="site-kendidit" style="--plate:#d9cff2; --plate-fg:#1d1630;" aria-labelledby="n-kendidit" aria-roledescription="slide">
-          <div class="site-stage">
-            <div class="devices" data-view="front">
-              <span class="plate-bg" aria-hidden="true"></span>
-              <figure class="dev-desk">
-                <div class="dev-bar" aria-hidden="true"><i></i><i></i><i></i><span>kendidit.vercel.app</span></div>
-                <div class="dev-screen">
-                  <img class="v-front" src="img/sites/kenya-desktop.webp" width="1200" height="750" alt="ken.didit homepage: 'Braids, locs and quick weaves by Kenya' with starting prices" loading="lazy">
-                  <img class="v-inside" src="img/sites/kenya-mid.webp" width="1200" height="750" alt="ken.didit booking flow with style chips, an October calendar and the appointment slip" loading="lazy">
-                </div>
-              </figure>
-              <figure class="dev-phone"><img src="img/sites/kenya-mobile.webp" width="520" height="1125" alt="ken.didit homepage on a phone" loading="lazy"><video class="dev-vid" data-src="video/kenya" muted playsinline loop preload="none" aria-hidden="true" tabindex="-1"></video></figure>
-            </div>
-            <div class="view-tabs" role="group" aria-label="Desktop view for ken.didit"><button type="button" aria-pressed="true" data-view="front">Front page</button><button type="button" aria-pressed="false" data-view="inside">Booking</button></div>
-          </div>
-          <div class="site-body">
-            <header class="site-head">
-              <h3 class="site-name" id="n-kendidit">ken.didit</h3>
-              <p class="site-kind">Client · Kenya's braids, locs and quick weaves</p>
-              <p class="site-meta"><a class="visit" href="https://kendidit.vercel.app" target="_blank" rel="noopener">Open kendidit.vercel.app <svg aria-hidden="true"><use href="#i-out"/></svg></a><span class="site-upd">Updated <time datetime="2026-10-10">Oct 10, 2026</time></span></p>
-            </header>
-            <p class="site-what">Kenya braids hair and books clients through Instagram. The site turns a long DM thread into one booking flow: pick a style, see the price and time, pick an open day, pay the deposit.</p>
-            <div class="tabs" data-tabs>
-              <div class="tab-list" role="tablist" aria-label="ken.didit details"><button type="button" role="tab" id="kendidit-t0" aria-controls="kendidit-p0" aria-selected="true">Features</button><button type="button" role="tab" id="kendidit-t1" aria-controls="kendidit-p1" aria-selected="false" tabindex="-1">For the owner</button><button type="button" role="tab" id="kendidit-t2" aria-controls="kendidit-p2" aria-selected="false" tabindex="-1">$15 plan</button></div>
-              <div class="tab-panel" role="tabpanel" id="kendidit-p0" aria-labelledby="kendidit-t0" tabindex="0"><ul class="site-feats"><li>An owner panel on her phone for booking requests, hours, prices, photos, policies and FAQ.</li><li>One tap adds a confirmed booking to her Apple Calendar, with a reminder the day before to send the address.</li><li>A 3-step booker. Add-ons change both the price and the time estimate.</li><li>Deposit through Stripe (Apple Pay or card), then the request goes to Kenya by text or Instagram DM.</li><li>23 styles in 6 categories, each with its price and how long it takes.</li><li>A booking calendar that reads her owner panel, with a backup schedule built in.</li><li>A live slip with the total, the $15 deposit and the balance due.</li><li>After sending, the client gets a calendar file and a Google Calendar link.</li><li>A gallery she updates herself, where "Book this style" picks the service, and a plaited-k logo.</li></ul></div><div class="tab-panel" role="tabpanel" id="kendidit-p1" aria-labelledby="kendidit-t1" tabindex="0" hidden><p><b>She runs:</b> her booking requests, open days and times, prices, gallery photos, policies and FAQ, from an owner panel on her phone. Payments sit in her Stripe dashboard.</p><p><b>New clients:</b> people book from the link in her bio at any hour, and they see the price and time before they ask.</p><p><b>Time saved:</b> every request arrives with the style, add-ons, date, time and deposit status, so no back-and-forth to collect details.</p></div><div class="tab-panel" role="tabpanel" id="kendidit-p2" aria-labelledby="kendidit-t2" tabindex="0" hidden><p>I keep her panel, booking flow and deposit link working, and make any bigger change she asks for, like a new style or page.</p><p><b>Recent updates:</b> booking requests in her panel with an Apple Calendar button, editable policies and FAQ, an owner panel for her hours, prices and photos, every photo upscaled and shown uncropped, a saved-progress booking flow and a new logo.</p></div>
-            </div>
-          </div>
-        </article>
-        <article class="site panel site-flip" id="site-marlatrice" style="--plate:#ece4d6; --plate-fg:#141210;" aria-labelledby="n-marlatrice" aria-roledescription="slide">
-          <div class="site-stage">
-            <div class="devices" data-view="front">
-              <span class="plate-bg" aria-hidden="true"></span>
-              <figure class="dev-desk">
-                <div class="dev-bar" aria-hidden="true"><i></i><i></i><i></i><span>mariahhairpage.vercel.app</span></div>
-                <div class="dev-screen">
-                  <img class="v-front" src="img/sites/mariah-desktop.webp" width="1200" height="750" alt="Mar Latrice Styles homepage with the serif wordmark and a portrait" loading="lazy">
-                  <img class="v-inside" src="img/sites/mariah-mid.webp" width="1200" height="750" alt="Mar Latrice Styles service menu with the New Client ticket and prices" loading="lazy">
-                </div>
-              </figure>
-              <figure class="dev-phone"><img src="img/sites/mariah-mobile.webp" width="520" height="1125" alt="Mar Latrice Styles homepage on a phone" loading="lazy"><video class="dev-vid" data-src="video/mariah" muted playsinline loop preload="none" aria-hidden="true" tabindex="-1"></video></figure>
-            </div>
-            <div class="view-tabs" role="group" aria-label="Desktop view for Mar Latrice Styles"><button type="button" aria-pressed="true" data-view="front">Front page</button><button type="button" aria-pressed="false" data-view="inside">Menu</button></div>
-          </div>
-          <div class="site-body">
-            <header class="site-head">
-              <h3 class="site-name" id="n-marlatrice">Mar Latrice Styles</h3>
-              <p class="site-kind">Client · Healthy-hair salon, West Allis</p>
-              <p class="site-meta"><a class="visit" href="https://mariahhairpage.vercel.app" target="_blank" rel="noopener">Open mariahhairpage.vercel.app <svg aria-hidden="true"><use href="#i-out"/></svg></a><span class="site-upd">Updated <time datetime="2026-10-10">Oct 10, 2026</time></span></p>
-            </header>
-            <p class="site-what">A healthy-hair salon in West Allis. Every service lists its price, deposit and time, and clients book an open time right on the page.</p>
-            <div class="tabs" data-tabs>
-              <div class="tab-list" role="tablist" aria-label="Mar Latrice Styles details"><button type="button" role="tab" id="marlatrice-t0" aria-controls="marlatrice-p0" aria-selected="true">Features</button><button type="button" role="tab" id="marlatrice-t1" aria-controls="marlatrice-p1" aria-selected="false" tabindex="-1">For the owner</button><button type="button" role="tab" id="marlatrice-t2" aria-controls="marlatrice-p2" aria-selected="false" tabindex="-1">$15 plan</button></div>
-              <div class="tab-panel" role="tabpanel" id="marlatrice-p0" aria-labelledby="marlatrice-t0" tabindex="0"><ul class="site-feats"><li>A live 3D silk press: a lock of hair goes from coiled to sleek as you scroll.</li><li>33 services in 7 categories, with price, deposit and time on every row. The menu works with JavaScript off.</li><li>Booking on the page: a service, add-ons, an open day and time, then a request by text that also lands in her panel.</li><li>Tap a service for a detail sheet whose Book button fills in the booker.</li><li>Search and category chips with a running count of matches.</li><li>"How booking works" in four steps, and her ten policies in plain words.</li><li>Seven of her Instagram posts, uncropped, each linking to the original.</li></ul></div><div class="tab-panel" role="tabpanel" id="marlatrice-p1" aria-labelledby="marlatrice-t1" tabindex="0" hidden><p><b>She runs:</b> open times, the full menu with deposits and descriptions, photos, policies and reviews, from an owner panel on her phone. It turns on once her booking database is set up.</p><p><b>New clients:</b> first-timers get a clear "start here" service and the full menu before they book, so they pick the right appointment.</p><p><b>Time saved:</b> deposits, the 48-hour cancel rule and the late fee sit on the page, so clients read the rules before they book.</p></div><div class="tab-panel" role="tabpanel" id="marlatrice-p2" aria-labelledby="marlatrice-t2" tabindex="0" hidden><p>I keep her booking, panel and deposit links working, and make any bigger change she asks for.</p><p><b>Recent updates:</b> booking moved from Square onto her own site, with an owner panel, request alerts, privacy and terms pages.</p></div>
-            </div>
-          </div>
-        </article>
-        <article class="site panel" id="site-lucent" style="--plate:#1d1924; --plate-fg:#f3efe8;" aria-labelledby="n-lucent" aria-roledescription="slide">
-          <div class="site-stage">
-            <div class="devices" data-view="front">
-              <span class="plate-bg" aria-hidden="true"></span>
-              <figure class="dev-desk">
-                <div class="dev-bar" aria-hidden="true"><i></i><i></i><i></i><span>testbrand-ten.vercel.app</span></div>
-                <div class="dev-screen">
-                  <img class="v-front" src="img/sites/lucent-desktop.webp" width="1200" height="750" alt="Lucent homepage on desktop: 'Every garment is a statement' over a dark city scene" loading="lazy">
-                  <img class="v-inside" src="img/sites/lucent-mid.webp" width="1200" height="750" alt="Lucent Bloom chapter with Blush, Orchid and Iris colorway cards" loading="lazy">
-                </div>
-              </figure>
-              <figure class="dev-phone"><img src="img/sites/lucent-mobile.webp" width="520" height="1125" alt="Lucent homepage on a phone" loading="lazy"><video class="dev-vid" data-src="video/lucent" muted playsinline loop preload="none" aria-hidden="true" tabindex="-1"></video></figure>
-            </div>
-            <div class="view-tabs" role="group" aria-label="Desktop view for Lucent"><button type="button" aria-pressed="true" data-view="front">Front page</button><button type="button" aria-pressed="false" data-view="inside">Inside</button></div>
-          </div>
-          <div class="site-body">
-            <header class="site-head">
-              <h3 class="site-name" id="n-lucent">Lucent</h3>
-              <p class="site-kind">My own streetwear brand · Drop 01 store</p>
-              <p class="site-meta"><a class="visit" href="https://testbrand-ten.vercel.app" target="_blank" rel="noopener">Open testbrand-ten.vercel.app <svg aria-hidden="true"><use href="#i-out"/></svg></a><span class="site-upd">Updated <time datetime="2026-09-11">Sep 11, 2026</time></span></p>
-            </header>
-            <p class="site-what">Lucent is my streetwear brand. Pick a colorway in the Drop 01 store and the whole page changes with it: colors, corners and the scene behind everything.</p>
-            <div class="tabs" data-tabs>
-              <div class="tab-list" role="tablist" aria-label="Lucent details"><button type="button" role="tab" id="lucent-t0" aria-controls="lucent-p0" aria-selected="true">Features</button><button type="button" role="tab" id="lucent-t1" aria-controls="lucent-p1" aria-selected="false" tabindex="-1">Behind the store</button><button type="button" role="tab" id="lucent-t2" aria-controls="lucent-p2" aria-selected="false" tabindex="-1">Built to grow</button></div>
-              <div class="tab-panel" role="tabpanel" id="lucent-p0" aria-labelledby="lucent-t0" tabindex="0"><ul class="site-feats"><li>Nine colorways move the site through four hand-built scenes: Concrete, Shore, Bloom and Meadow.</li><li>Stock per size, a three-question size finder, US/UK/EU/AU sizes and a side-by-side compare.</li><li>A cart with bundle pricing, gift wrap and a free-shipping bar.</li><li>The first colorway follows the visitor's time of day.</li><li>A countdown switched the store from pre-launch to pre-order on its own.</li><li>Five currencies, light and dark mode, and a sound toggle.</li></ul></div><div class="tab-panel" role="tabpanel" id="lucent-p1" aria-labelledby="lucent-t1" tabindex="0" hidden><p>An admin page edits price and stock per size and exports the numbers as a file.</p><p>Checkout and email signups go live once Stripe and a mail service are connected. Until then the store says so instead of faking an order.</p></div><div class="tab-panel" role="tabpanel" id="lucent-p2" aria-labelledby="lucent-t2" tabindex="0" hidden><p>One file, no build step. New drops, colorways, prices and stock go in through one settings block.</p><p>In one day of updates the store grew from 776 lines to 1,924.</p></div>
-            </div>
-          </div>
-        </article>
-        <!-- TODO(Ty): these shots were rendered offline, so the map area on the desktop and phone views is blank.
-             Replace hiddengems-desktop.webp / hiddengems-mobile.webp with live screenshots that show the map tiles. -->
-        <article class="site panel site-flip" id="site-hiddengems" style="--plate:#f0e6d6; --plate-fg:#1b1712;" aria-labelledby="n-hiddengems" aria-roledescription="slide">
-          <div class="site-stage">
-            <div class="devices" data-view="front">
-              <span class="plate-bg" aria-hidden="true"></span>
-              <figure class="dev-desk">
-                <div class="dev-bar" aria-hidden="true"><i></i><i></i><i></i><span>city-azure.vercel.app</span></div>
-                <div class="dev-screen">
-                  <img class="v-front" src="img/sites/hiddengems-desktop.webp" width="1200" height="750" alt="Hidden Gems field-guide homepage with the city picker" loading="lazy">
-                </div>
-              </figure>
-              <figure class="dev-phone"><img src="img/sites/hiddengems-mobile.webp" width="375" height="812" alt="Hidden Gems homepage on a phone" loading="lazy"></figure>
-            </div>
-          </div>
-          <div class="site-body">
-            <header class="site-head">
-              <h3 class="site-name" id="n-hiddengems">Hidden Gems</h3>
-              <p class="site-kind">My own web app · City guide</p>
-              <p class="site-meta"><a class="visit" href="https://city-azure.vercel.app" target="_blank" rel="noopener">Open city-azure.vercel.app <svg aria-hidden="true"><use href="#i-out"/></svg></a><span class="site-upd">Updated <time datetime="2026-10-09">Oct 9, 2026</time></span></p>
-            </header>
-            <p class="site-what">A city guide for the local spots guidebooks miss. It looks like a field guide, and every spot card is a numbered luggage tag.</p>
-            <div class="tabs" data-tabs>
-              <div class="tab-list" role="tablist" aria-label="Hidden Gems details"><button type="button" role="tab" id="hiddengems-t0" aria-controls="hiddengems-p0" aria-selected="true">Features</button><button type="button" role="tab" id="hiddengems-t1" aria-controls="hiddengems-p1" aria-selected="false" tabindex="-1">How it works</button><button type="button" role="tab" id="hiddengems-t2" aria-controls="hiddengems-p2" aria-selected="false" tabindex="-1">Security</button></div>
-              <div class="tab-panel" role="tabpanel" id="hiddengems-p0" aria-labelledby="hiddengems-t0" tabindex="0"><ul class="site-feats"><li>Pick a city by map pin, list or search, then one of six vibes.</li><li>Six spots per search, each with a photo, a must-try and an insider tip.</li><li>A city panel with weather, local time, currency rate, daily budget and safety notes.</li><li>Saved places, local phrases, nearby cities and a printable 3-day plan.</li></ul></div><div class="tab-panel" role="tabpanel" id="hiddengems-p1" aria-labelledby="hiddengems-t1" tabindex="0" hidden><p>Each search goes to a small server function on Vercel. The function asks Claude for the picks and Pexels for the photos.</p><p>Loading, error and no-photo states are designed too, so a slow answer never looks broken.</p></div><div class="tab-panel" role="tabpanel" id="hiddengems-p2" aria-labelledby="hiddengems-t2" tabindex="0" hidden><p>API keys stay on the server. The proxy only takes this app's requests from this site, caps size and length, and rate-limits each visitor.</p><p>Text from the AI is escaped before it reaches the page.</p></div>
-            </div>
-          </div>
-        </article>
-
-        <aside class="panel panel-end" aria-label="Get a free sample">
-          <p class="end-line">Your business could be next.</p>
-          <p class="end-sub">I build a free sample site first. You pay the $80 only if you want it.</p>
-          <a class="btn btn-ink" href="#connect" data-subject="Website for my business">Get a free sample</a>
-        </aside>
-          </div>
+        <div class="reel-nav">
+          <button type="button" class="round" data-reel="prev" aria-label="Previous site"><svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+          <p>Drag to spin. Tap a site to read about it.</p>
+          <button type="button" class="round" data-reel="next" aria-label="Next site"><svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
         </div>
       </div>
     </section>
 
-    <!-- ═══ What your site can do ═══
-         One short pinned scene (with motion): scrolling swaps the four groups in place, and the group buttons
-         jump to them. Without the pin the buttons work as ordinary tabs. Every line is a service I offer. -->
-    <section id="features" class="sec" aria-labelledby="features-title">
-      <div class="cap wrap">
-        <header class="cap-head">
-          <h2 class="sec-title" id="features-title">What your site can do</h2>
-          <p class="sec-intro">Everything here is something I build. Pick what fits your business and I put it in your free sample.</p>
-        </header>
-        <div class="cap-stage" data-tabs>
-          <div class="cap-tabs tab-list" role="tablist" aria-label="Site features">
-            <button type="button" role="tab" id="cap-t0" aria-controls="cap-p0" aria-selected="true">Get booked</button>
-            <button type="button" role="tab" id="cap-t1" aria-controls="cap-p1" aria-selected="false" tabindex="-1">Show your work</button>
-            <button type="button" role="tab" id="cap-t2" aria-controls="cap-p2" aria-selected="false" tabindex="-1">Stand out</button>
-            <button type="button" role="tab" id="cap-t3" aria-controls="cap-p3" aria-selected="false" tabindex="-1">Get found, stay current</button>
-          </div>
-          <div class="cap-rail" aria-hidden="true"><i></i></div>
-          <div class="cap-groups">
-            <div class="cap-group tab-panel" role="tabpanel" id="cap-p0" aria-labelledby="cap-t0">
-              <p class="cap-word" aria-hidden="true">Booked</p>
-              <ul class="cap-list">
-                <li><b>Booking calendars</b><span>Clients pick a service, a day and a time, and the request reaches you ready to confirm.</span></li>
-                <li><b>Owner panel</b><span>Confirm booking requests and change your hours, prices, photos and FAQ from your phone. The site updates when you save.</span></li>
-                <li><b>Price lists</b><span>Every service with its price and time, so people show up knowing the cost.</span></li>
-                <li><b>Lead inbox</b><span>Tour and contact forms land in your panel with call and text buttons, plus spam protection.</span></li>
-              </ul>
-            </div>
-            <div class="cap-group tab-panel" role="tabpanel" id="cap-p1" aria-labelledby="cap-t1" hidden>
-              <p class="cap-word" aria-hidden="true">Seen</p>
-              <ul class="cap-list">
-                <li><b>Photo galleries</b><span>Your real work, sharp and uncropped, with filters and full-size views.</span></li>
-                <li><b>Logos</b><span>A logo made for your business, plus the app icon and share image to match.</span></li>
-                <li><b>Mobile-first design</b><span>Built for the phone in your customer's hand first, then the laptop.</span></li>
-              </ul>
-            </div>
-            <div class="cap-group tab-panel" role="tabpanel" id="cap-p2" aria-labelledby="cap-t2" hidden>
-              <p class="cap-word" aria-hidden="true">Moving</p>
-              <ul class="cap-list">
-                <li><b>Interactive 3D</b><span>A live 3D model visitors turn and play with, like the figure on my cover. Priced on its own.</span></li>
-                <li><b>Scroll animations</b><span>Words and photos move as people scroll, so your page feels made by hand.</span></li>
-                <li><b>Loading screens</b><span>A branded loader with your logo, tied to real load progress, not a fake timer.</span></li>
-              </ul>
-            </div>
-            <div class="cap-group tab-panel" role="tabpanel" id="cap-p3" aria-labelledby="cap-t3" hidden>
-              <p class="cap-word" aria-hidden="true">Found</p>
-              <ul class="cap-list">
-                <li><b>Search and share setup</b><span>Titles, descriptions and preview images, so Google and group chats show you right.</span></li>
-                <li><b>Your own domain</b><span>Your own web address, bought at cost and set up for you.</span></li>
-                <li><b>Monthly updates</b><span>On the $15 plan, send me a change and I make it. You never touch the code.</span></li>
-              </ul>
-            </div>
+    <!-- ═══ Work ═══ -->
+    <section class="sec wrap" id="work" aria-labelledby="work-title">
+      <header class="sec-head">
+        <p class="sec-num">01 / Work</p>
+        <h2 class="h-sec" id="work-title">Five sites. <em>All live,</em> all in use.</h2>
+        <p class="lede">Four Milwaukee-area businesses and one app of my own. Each one is designed and coded from scratch, made for phones first, and kept up to date by me.</p>
+      </header>
+
+      <article class="case" id="essence" style="--glow:96,112,230" aria-labelledby="t-essence">
+        <div class="case-text">
+          <p class="case-n"><span>01</span> · Client</p>
+          <h3 id="t-essence">Essence of Childcare University</h3>
+          <p class="case-kind">Licensed childcare center, Milwaukee · open 6 AM to midnight</p>
+          <p class="case-what">The site answers what parents ask before they call: rooms, tuition, meals, rides and how to enroll.</p>
+          <ul class="pts">
+            <li>Eleven pages, a Call, Tour and Enroll bar on phones, and an open-now status in Milwaukee time.</li>
+            <li>Enrollment, job and tour forms land in the center's own staff console, with error checks and spam protection.</li>
+            <li>A speed pass cut the first load on phones from about 5.6 MB to 0.5 MB.</li>
+          </ul>
+          <p class="case-owner"><b>The owner runs</b> a staff console at /console: roster, shifts, a month calendar and a lead inbox.</p>
+          <div class="case-links">
+            <a class="btn" href="https://www.essencechildcare.com" target="_blank" rel="noopener">Open essencechildcare.com<svg aria-hidden="true"><use href="#i-out"/></svg></a>
           </div>
         </div>
-      </div>
-    </section>
-
-    <!-- ═══ Owner controls (tabs) ═══ -->
-    <section id="owners" class="sec" aria-labelledby="owners-title">
-      <div class="wrap">
-        <header class="sec-head">
-          <h2 class="sec-title" id="owners-title">Change your site without calling me</h2>
-          <p class="sec-intro">Some updates should not wait on a developer. Here is what owners run themselves today, and what I set up next.</p>
-        </header>
-        <div class="tabs owners-tabs" data-tabs>
-          <div class="tab-list" role="tablist" aria-label="Owner controls">
-            <button type="button" role="tab" id="own-t0" aria-controls="own-p0" aria-selected="true"><span class="key key-live" aria-hidden="true"></span>Kenya's panel</button>
-            <button type="button" role="tab" id="own-t1" aria-controls="own-p1" aria-selected="false" tabindex="-1"><span class="key key-live" aria-hidden="true"></span>Mar Latrice</button>
-            <button type="button" role="tab" id="own-t3" aria-controls="own-p3" aria-selected="false" tabindex="-1"><span class="key key-live" aria-hidden="true"></span>Essence console</button>
-            <button type="button" role="tab" id="own-t2" aria-controls="own-p2" aria-selected="false" tabindex="-1"><span class="key key-plan" aria-hidden="true"></span>Planned next</button>
-          </div>
-          <div class="tab-panel own-panel own-kd" role="tabpanel" id="own-p0" aria-labelledby="own-t0" tabindex="0">
-            <div class="own-text">
-              <h3>Kenya runs her bookings, hours, prices and photos from her phone</h3>
-              <p>She signs in with her phone number and a password. Booking requests from her site land in the panel. One tap confirms a request and books that time on her site, and the next tap adds it to her Apple Calendar. She also opens and closes days, edits prices and photos, and rewrites her policies and FAQ. Her site updates the moment a change saves, and only her account can change anything.</p>
-            </div>
-            <!-- Working demo of the idea, wired to nothing. Her real panel is in the screens below. -->
-            <figure class="od" aria-labelledby="od-cap">
-              <div class="od-pane od-panel">
-                <p class="od-k">Her panel</p>
-                <p class="od-wk">Week of Oct 18</p>
-                <div class="od-days" role="group" aria-label="Demo week. Tap a day to open or close it.">
-                  <button type="button" data-d="0" aria-pressed="false"><span>Sun</span><b>18</b></button>
-                  <button type="button" data-d="1" aria-pressed="false"><span>Mon</span><b>19</b></button>
-                  <button type="button" data-d="2" aria-pressed="true"><span>Tue</span><b>20</b></button>
-                  <button type="button" data-d="3" aria-pressed="true"><span>Wed</span><b>21</b></button>
-                  <button type="button" data-d="4" aria-pressed="false"><span>Thu</span><b>22</b></button>
-                  <button type="button" data-d="5" aria-pressed="true"><span>Fri</span><b>23</b></button>
-                  <button type="button" data-d="6" aria-pressed="false"><span>Sat</span><b>24</b></button>
-                </div>
-                <p class="od-status" role="status" aria-live="polite"><i aria-hidden="true"></i><span>Tap a day</span></p>
+        <div>
+          <div class="stage" data-view="front">
+            <figure class="desk" style="margin:0">
+              <div class="desk-bar" aria-hidden="true"><i></i><i></i><i></i><span>essencechildcare.com</span></div>
+              <div class="screen">
+                <img src="img/sites/essence-desktop.webp" srcset="img/sites/essence-desktop-800.webp 800w, img/sites/essence-desktop.webp 1440w" sizes="(max-width: 900px) calc(100vw - 40px), min(54vw, 760px)" width="1440" height="900" alt="Essence homepage: 'Welcome to Essence of Childcare University' with polaroid photos and arched classroom cards" loading="lazy" decoding="async">
+                <img src="img/sites/essence-mid.webp" srcset="img/sites/essence-mid-800.webp 800w, img/sites/essence-mid.webp 1200w" sizes="(max-width: 900px) calc(100vw - 40px), min(54vw, 760px)" width="1200" height="750" alt="Essence section 'Care built around real families' with a photo grid and info cards" loading="lazy" decoding="async">
               </div>
-              <div class="od-link" aria-hidden="true"><span>saves to her site</span></div>
-              <div class="od-pane od-site" aria-hidden="true">
-                <p class="od-k">Her booking calendar</p>
-                <p class="od-wk">October</p>
-                <div class="od-cal"><i data-d="0"></i><i data-d="1"></i><i data-d="2" class="on"></i><i data-d="3" class="on"></i><i data-d="4"></i><i data-d="5" class="on"></i><i data-d="6"></i></div>
-                <p class="od-next">3 open days this week</p>
-              </div>
-              <figcaption id="od-cap">Demo. Tap a day to see the idea. It is not her live schedule.</figcaption>
             </figure>
-            <div class="od-screens">
-              <p class="od-screens-k">Her real panel, shown with example data</p>
-              <ul>
-                <li><img src="img/owner/panel-requests-300.webp" srcset="img/owner/panel-requests-300.webp 300w, img/owner/panel-requests-600.webp 600w" sizes="(max-width: 600px) 60vw, 190px" width="300" height="649" loading="lazy" decoding="async" alt="Kenya's panel, Requests tab: a confirmed example booking with an Add to Apple Calendar button"><span>Requests</span></li>
-                <li><img src="img/owner/panel-hours-300.webp" srcset="img/owner/panel-hours-300.webp 300w, img/owner/panel-hours-600.webp 600w" sizes="(max-width: 600px) 60vw, 190px" width="300" height="649" loading="lazy" decoding="async" alt="Kenya's panel, Hours tab: a month calendar with open days marked in lilac"><span>Hours</span></li>
-                <li><img src="img/owner/panel-prices-300.webp" srcset="img/owner/panel-prices-300.webp 300w, img/owner/panel-prices-600.webp 600w" sizes="(max-width: 600px) 60vw, 190px" width="300" height="649" loading="lazy" decoding="async" alt="Kenya's panel, Prices tab: knotless options with prices and times"><span>Prices</span></li>
-                <li><img src="img/owner/panel-photos-300.webp" srcset="img/owner/panel-photos-300.webp 300w, img/owner/panel-photos-600.webp 600w" sizes="(max-width: 600px) 60vw, 190px" width="300" height="649" loading="lazy" decoding="async" alt="Kenya's panel, Photos tab: an Add photos button above her gallery"><span>Photos</span></li>
-                <li><img src="img/owner/panel-info-300.webp" srcset="img/owner/panel-info-300.webp 300w, img/owner/panel-info-600.webp 600w" sizes="(max-width: 600px) 60vw, 190px" width="300" height="649" loading="lazy" decoding="async" alt="Kenya's panel, Info tab: her policy cards, each one editable"><span>Info</span></li>
-              </ul>
-            </div>
+            <div class="phone"><img src="img/sites/essence-mobile.webp" srcset="img/sites/essence-mobile-260.webp 260w, img/sites/essence-mobile.webp 520w" sizes="(max-width: 760px) 46vw, 240px" width="520" height="1125" alt="" loading="lazy" decoding="async"></div>
           </div>
-          <div class="tab-panel own-panel" role="tabpanel" id="own-p1" aria-labelledby="own-t1" tabindex="0" hidden>
-            <div class="own-text">
-              <h3>Mar Latrice's site now books on its own page</h3>
-              <p>Clients pick a service, add-ons and an open time without leaving her site. She gets the same phone panel as Kenya, built around her menu: a deposit and a description on every service. The panel turns on once her booking database is set up. Until then, clients book by text.</p>
-            </div>
-            <dl class="live-points">
-              <div><dt>Open times</dt><dd>Set in her panel</dd></div>
-              <div><dt>Deposits</dt><dd>One payment link per amount</dd></div>
-              <div><dt>Site menu</dt><dd>33 services she edits herself</dd></div>
-            </dl>
+          <div class="views" role="group" aria-label="Essence desktop view"><button type="button" aria-pressed="true" data-view="front">Front page</button><button type="button" aria-pressed="false" data-view="inside">Inside</button></div>
+        </div>
+      </article>
+
+      <article class="case" id="dawgcity" style="--glow:228,64,48" aria-labelledby="t-dawg">
+        <div class="case-text">
+          <p class="case-n"><span>02</span> · Client</p>
+          <h3 id="t-dawg">Dawg City</h3>
+          <p class="case-kind">Mr. Ken's hot dog stand, 3rd Street Market Hall</p>
+          <p class="case-what">The site sells the food first: big photos, the full menu and two buttons to order.</p>
+          <ul class="pts">
+            <li>A live open or closed badge from the stand's real hours, with today highlighted.</li>
+            <li>A 39-item menu in tabs, with prices matched to the live ordering page.</li>
+            <li>Order Pickup opens me&amp;u, Get Delivery opens DoorDash, and a fixed order bar sits on phones.</li>
+          </ul>
+          <p class="case-owner"><b>The owner runs</b> orders in the me&amp;u and DoorDash accounts he already uses. I push menu and hour changes for him.</p>
+          <div class="case-links">
+            <a class="btn" href="https://dawgcity.vercel.app" target="_blank" rel="noopener">Open dawgcity.vercel.app<svg aria-hidden="true"><use href="#i-out"/></svg></a>
           </div>
-          <div class="tab-panel own-panel own-es" role="tabpanel" id="own-p3" aria-labelledby="own-t3" tabindex="0" hidden>
-            <div class="own-text">
-              <h3>Essence runs the whole center from one staff console</h3>
-              <p>Staff sign in at essencechildcare.com/console. Today shows who is expected, who is on shift, care notes and new requests. The calendar covers the whole month, then opens any day by room. Tour, enrollment and job forms from the site land in the Requests inbox on their own, and one tap adds a family to the roster.</p>
-            </div>
-            <dl class="live-points">
-              <div><dt>Lead inbox</dt><dd>Website forms arrive with call, text and email buttons</dd></div>
-              <div><dt>Calendar</dt><dd>Month, week and day, with one-day changes</dd></div>
-              <div><dt>Paperwork</dt><dd>Printed sign-in sheets and roster exports</dd></div>
-            </dl>
-            <div class="es-screens">
-              <p class="od-screens-k">The real console, shown with made-up example data</p>
-              <ul class="es-desk">
-                <li><img src="img/owner/console-today-800.webp" srcset="img/owner/console-today-800.webp 800w, img/owner/console-today-1600.webp 1600w" sizes="(max-width: 600px) 84vw, 33vw" width="800" height="500" loading="lazy" decoding="async" alt="Essence console Today screen: children and staff counts, an hour-by-hour chart of the day and requests to answer, all example data"><span>Today</span></li>
-                <li><img src="img/owner/console-month-800.webp" srcset="img/owner/console-month-800.webp 800w, img/owner/console-month-1600.webp 1600w" sizes="(max-width: 600px) 84vw, 33vw" width="800" height="500" loading="lazy" decoding="async" alt="Essence console month calendar: each weekday shows children expected by room and staff on shift, example data"><span>Month</span></li>
-                <li><img src="img/owner/console-requests-800.webp" srcset="img/owner/console-requests-800.webp 800w, img/owner/console-requests-1600.webp 1600w" sizes="(max-width: 600px) 84vw, 33vw" width="800" height="500" loading="lazy" decoding="async" alt="Essence console Requests inbox: example website requests with Call, Text, status and Add to roster buttons"><span>Requests</span></li>
-              </ul>
-              <ul class="es-phone">
-                <li><img src="img/owner/console-phone-today-300.webp" srcset="img/owner/console-phone-today-300.webp 300w, img/owner/console-phone-today-600.webp 600w" sizes="(max-width: 600px) 42vw, 150px" width="300" height="649" loading="lazy" decoding="async" alt="Essence console Today screen on a phone, example data"><span>Phone</span></li>
-                <li><img src="img/owner/console-phone-day-300.webp" srcset="img/owner/console-phone-day-300.webp 300w, img/owner/console-phone-day-600.webp 600w" sizes="(max-width: 600px) 42vw, 150px" width="300" height="649" loading="lazy" decoding="async" alt="Essence console day view on a phone, with rooms and staff on shift, example data"><span>Day view</span></li>
-              </ul>
-            </div>
+        </div>
+        <div>
+          <div class="stage" data-view="front">
+            <figure class="desk" style="margin:0">
+              <div class="desk-bar" aria-hidden="true"><i></i><i></i><i></i><span>dawgcity.vercel.app</span></div>
+              <div class="screen">
+                <img src="img/sites/dawgcity-desktop.webp" srcset="img/sites/dawgcity-desktop-800.webp 800w, img/sites/dawgcity-desktop.webp 1440w" sizes="(max-width: 900px) calc(100vw - 40px), min(54vw, 760px)" width="1440" height="900" alt="Dawg City homepage: 'The specialty dawg of Milwaukee' over a hot dog photo" loading="lazy" decoding="async">
+                <img src="img/sites/dawgcity-mid.webp" srcset="img/sites/dawgcity-mid-800.webp 800w, img/sites/dawgcity-mid.webp 1200w" sizes="(max-width: 900px) calc(100vw - 40px), min(54vw, 760px)" width="1200" height="750" alt="Dawg City signature dawgs: Boss Hogg, Hickory, Slaw and Chili Cheese cards" loading="lazy" decoding="async">
+              </div>
+            </figure>
+            <div class="phone"><img src="img/sites/dawgcity-mobile.webp" srcset="img/sites/dawgcity-mobile-260.webp 260w, img/sites/dawgcity-mobile.webp 520w" sizes="(max-width: 760px) 46vw, 240px" width="520" height="1125" alt="" loading="lazy" decoding="async"></div>
           </div>
-          <div class="tab-panel own-panel" role="tabpanel" id="own-p2" aria-labelledby="own-t2" tabindex="0" hidden>
-            <p class="planned-intro">Not built yet. Each one goes into the same kind of phone panel Kenya uses.</p>
-            <ul class="planned-list">
-              <li><b>Hours and closures</b>Holiday closures and an announcement banner, set from the panel.</li>
-              <li><b>Sold-out toggles</b>Mark a food item sold out for the day with one tap.</li>
-              <li><b>Specials and events</b>This week's specials or upcoming events.</li>
-              <li><b>Lead text alerts</b>A text to the owner the moment a website form comes in.</li>
-              <li><b>Reviews you choose</b>Paste in a real review from a client and pick which ones show on your site.</li>
-              <li><b>Team members</b>Add a second stylist or cook with their own hours, services and photos.</li>
-              <li><b>Visit stats</b>See how many people visited this week and how many tapped Book or Order.</li>
-              <li><b>Waitlist</b>Clients join a list for a full day, and the panel shows who to text when a time opens.</li>
-              <li><b>Reminder texts</b>An automatic text to each client the day before a confirmed booking.</li>
-              <li><b>Deposit check</b>Each booking shows whether its deposit cleared, matched from Stripe.</li>
-              <li><b>Calendar sync</b>Busy times in your own calendar close those slots on your site.</li>
-              <li><b>Client notes</b>Private notes on each client, like hair type or allergies, kept with their bookings.</li>
-              <li><b>Pickup orders</b>Customers order ahead, and you accept each order from the panel.</li>
-              <li><b>Staff time clock</b>Staff clock in and out from the console, and hours add up for payroll.</li>
-              <li><b>Gift cards</b>Sell gift cards through Stripe and mark them used from the panel.</li>
+          <div class="views" role="group" aria-label="Dawg City desktop view"><button type="button" aria-pressed="true" data-view="front">Front page</button><button type="button" aria-pressed="false" data-view="inside">Menu</button></div>
+        </div>
+      </article>
+
+      <article class="case" id="kendidit" style="--glow:150,118,240" aria-labelledby="t-ken">
+        <div class="case-text">
+          <p class="case-n"><span>03</span> · Client</p>
+          <h3 id="t-ken">ken.didit</h3>
+          <p class="case-kind">Kenya's braids, locs and quick weaves</p>
+          <p class="case-what">A long Instagram DM thread became one booking flow: pick a style, see the price and time, pick an open day, pay the deposit.</p>
+          <ul class="pts">
+            <li>A 3-step booker for 23 styles. Add-ons change both the price and the time estimate.</li>
+            <li>Deposits through Stripe (Apple Pay or card), then the request reaches Kenya with every detail filled in.</li>
+            <li>One tap adds a confirmed booking to her Apple Calendar.</li>
+          </ul>
+          <p class="case-owner"><b>The owner runs</b> requests, hours, prices, photos, policies and FAQ from a panel on her phone.</p>
+          <div class="case-links">
+            <a class="btn" href="https://kendidit.vercel.app" target="_blank" rel="noopener">Open kendidit.vercel.app<svg aria-hidden="true"><use href="#i-out"/></svg></a>
+          </div>
+        </div>
+        <div>
+          <div class="stage" data-view="front">
+            <figure class="desk" style="margin:0">
+              <div class="desk-bar" aria-hidden="true"><i></i><i></i><i></i><span>kendidit.vercel.app</span></div>
+              <div class="screen">
+                <img src="img/sites/kenya-desktop.webp" srcset="img/sites/kenya-desktop-800.webp 800w, img/sites/kenya-desktop.webp 1440w" sizes="(max-width: 900px) calc(100vw - 40px), min(54vw, 760px)" width="1440" height="900" alt="ken.didit homepage: 'Braids, locs and quick weaves by Kenya' with starting prices" loading="lazy" decoding="async">
+                <img src="img/sites/kenya-mid.webp" srcset="img/sites/kenya-mid-800.webp 800w, img/sites/kenya-mid.webp 1200w" sizes="(max-width: 900px) calc(100vw - 40px), min(54vw, 760px)" width="1200" height="750" alt="ken.didit booking flow with style chips, a calendar and the appointment slip" loading="lazy" decoding="async">
+              </div>
+            </figure>
+            <div class="phone"><img src="img/sites/kenya-mobile.webp" srcset="img/sites/kenya-mobile-260.webp 260w, img/sites/kenya-mobile.webp 520w" sizes="(max-width: 760px) 46vw, 240px" width="520" height="1125" alt="" loading="lazy" decoding="async"></div>
+          </div>
+          <div class="views" role="group" aria-label="ken.didit desktop view"><button type="button" aria-pressed="true" data-view="front">Front page</button><button type="button" aria-pressed="false" data-view="inside">Booking</button></div>
+        </div>
+      </article>
+
+      <article class="case" id="marlatrice" style="--glow:222,196,160" aria-labelledby="t-mar">
+        <div class="case-text">
+          <p class="case-n"><span>04</span> · Client</p>
+          <h3 id="t-mar">Mar Latrice Styles</h3>
+          <p class="case-kind">Healthy-hair salon, West Allis</p>
+          <p class="case-what">Every service lists its price, deposit and time, and clients book an open time right on the page.</p>
+          <ul class="pts">
+            <li>33 services in 7 categories, with search and category chips. The menu still works with JavaScript off.</li>
+            <li>Booking moved from Square onto her own site: service, add-ons, an open time, then a request by text.</li>
+            <li>Her ten policies in plain words, so clients read the rules before they book.</li>
+          </ul>
+          <p class="case-owner"><b>The owner runs</b> open times, the full menu, photos and policies from her phone panel once her booking database is switched on.</p>
+          <div class="case-links">
+            <a class="btn" href="https://mariahhairpage.vercel.app" target="_blank" rel="noopener">Open mariahhairpage.vercel.app<svg aria-hidden="true"><use href="#i-out"/></svg></a>
+          </div>
+        </div>
+        <div>
+          <div class="stage" data-view="front">
+            <figure class="desk" style="margin:0">
+              <div class="desk-bar" aria-hidden="true"><i></i><i></i><i></i><span>mariahhairpage.vercel.app</span></div>
+              <div class="screen">
+                <img src="img/sites/mariah-desktop.webp" srcset="img/sites/mariah-desktop-800.webp 800w, img/sites/mariah-desktop.webp 1440w" sizes="(max-width: 900px) calc(100vw - 40px), min(54vw, 760px)" width="1440" height="900" alt="Mar Latrice Styles homepage with the serif wordmark and a portrait" loading="lazy" decoding="async">
+                <img src="img/sites/mariah-mid.webp" srcset="img/sites/mariah-mid-800.webp 800w, img/sites/mariah-mid.webp 1200w" sizes="(max-width: 900px) calc(100vw - 40px), min(54vw, 760px)" width="1200" height="750" alt="Mar Latrice Styles service menu with prices" loading="lazy" decoding="async">
+              </div>
+            </figure>
+            <div class="phone"><img src="img/sites/mariah-mobile.webp" srcset="img/sites/mariah-mobile-260.webp 260w, img/sites/mariah-mobile.webp 520w" sizes="(max-width: 760px) 46vw, 240px" width="520" height="1125" alt="" loading="lazy" decoding="async"></div>
+          </div>
+          <div class="views" role="group" aria-label="Mar Latrice desktop view"><button type="button" aria-pressed="true" data-view="front">Front page</button><button type="button" aria-pressed="false" data-view="inside">Menu</button></div>
+        </div>
+      </article>
+
+      <article class="case" id="hiddengems" style="--glow:240,122,60" aria-labelledby="t-hg">
+        <div class="case-text">
+          <p class="case-n"><span>05</span> · My own app</p>
+          <h3 id="t-hg">Hidden Gems</h3>
+          <p class="case-kind">City guide web app</p>
+          <p class="case-what">A guide to the local spots guidebooks miss. Pick a city and a vibe, and get six spots with a photo, a must-try and an insider tip.</p>
+          <ul class="pts">
+            <li>Each search goes to a small Vercel server function that asks Claude for the picks and Pexels for the photos.</li>
+            <li>API keys stay on the server. The proxy only accepts this site's requests, caps input size and rate-limits each visitor.</li>
+            <li>Loading, error and no-photo states are designed too, so a slow answer never looks broken.</li>
+          </ul>
+          <div class="case-links">
+            <a class="btn" href="https://city-azure.vercel.app" target="_blank" rel="noopener">Open city-azure.vercel.app<svg aria-hidden="true"><use href="#i-out"/></svg></a>
+          </div>
+        </div>
+        <div>
+          <div class="stage" data-view="front">
+            <figure class="desk" style="margin:0">
+              <div class="desk-bar" aria-hidden="true"><i></i><i></i><i></i><span>city-azure.vercel.app</span></div>
+              <div class="screen">
+                <img src="img/sites/hiddengems-desktop.webp" srcset="img/sites/hiddengems-desktop-800.webp 800w, img/sites/hiddengems-desktop.webp 1440w" sizes="(max-width: 900px) calc(100vw - 40px), min(54vw, 760px)" width="1440" height="900" alt="Hidden Gems homepage: 'Uncover what the guidebooks miss' with a Begin exploring button" loading="lazy" decoding="async">
+              </div>
+            </figure>
+            <div class="phone"><img src="img/sites/hiddengems-mobile.webp" srcset="img/sites/hiddengems-mobile-260.webp 260w, img/sites/hiddengems-mobile.webp 520w" sizes="(max-width: 760px) 46vw, 240px" width="520" height="1125" alt="" loading="lazy" decoding="async"></div>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- ═══ Behind the sites ═══ -->
+    <section class="sec wrap" id="behind" aria-labelledby="behind-title">
+      <header class="sec-head">
+        <p class="sec-num">02 / Owner tools</p>
+        <h2 class="h-sec" id="behind-title">The part customers <em>never see.</em></h2>
+        <p class="lede">Owners should not wait on a developer to change their hours. So the sites come with tools they run themselves.</p>
+      </header>
+      <div class="behind">
+        <div class="panel-row">
+          <div>
+            <h3>Kenya runs her bookings from her phone</h3>
+            <p>Requests from her site land in the panel. One tap confirms a booking, the next adds it to her Apple Calendar. She opens and closes days, edits prices and photos, and rewrites her policies. Only her account can change anything.</p>
+          </div>
+          <div>
+            <ul class="shots">
+              <li><img src="img/owner/panel-requests-300.webp" srcset="img/owner/panel-requests-300.webp 300w, img/owner/panel-requests-600.webp 600w" sizes="(max-width: 900px) 38vw, 140px" width="300" height="649" loading="lazy" decoding="async" alt="Panel Requests tab: a confirmed example booking with an Add to Apple Calendar button"><span>Requests</span></li>
+              <li><img src="img/owner/panel-hours-300.webp" srcset="img/owner/panel-hours-300.webp 300w, img/owner/panel-hours-600.webp 600w" sizes="(max-width: 900px) 38vw, 140px" width="300" height="649" loading="lazy" decoding="async" alt="Panel Hours tab: a month calendar with open days marked"><span>Hours</span></li>
+              <li><img src="img/owner/panel-prices-300.webp" srcset="img/owner/panel-prices-300.webp 300w, img/owner/panel-prices-600.webp 600w" sizes="(max-width: 900px) 38vw, 140px" width="300" height="649" loading="lazy" decoding="async" alt="Panel Prices tab: style options with prices and times"><span>Prices</span></li>
+              <li><img src="img/owner/panel-photos-300.webp" srcset="img/owner/panel-photos-300.webp 300w, img/owner/panel-photos-600.webp 600w" sizes="(max-width: 900px) 38vw, 140px" width="300" height="649" loading="lazy" decoding="async" alt="Panel Photos tab: an Add photos button above her gallery"><span>Photos</span></li>
+              <li><img src="img/owner/panel-info-300.webp" srcset="img/owner/panel-info-300.webp 300w, img/owner/panel-info-600.webp 600w" sizes="(max-width: 900px) 38vw, 140px" width="300" height="649" loading="lazy" decoding="async" alt="Panel Info tab: editable policy cards"><span>Info</span></li>
             </ul>
+            <p class="note">Her real panel, shown with example data.</p>
+          </div>
+        </div>
+        <div class="panel-row">
+          <div>
+            <h3>Essence runs the whole center from one console</h3>
+            <p>Today shows who is expected, who is on shift and what needs an answer. The calendar covers the month and opens any day by room. Website forms arrive in the Requests inbox on their own, and one tap adds a family to the roster.</p>
+          </div>
+          <div>
+            <ul class="shots wide">
+              <li><img src="img/owner/console-today-800.webp" srcset="img/owner/console-today-800.webp 800w, img/owner/console-today-1600.webp 1600w" sizes="(max-width: 900px) 78vw, 260px" width="800" height="500" loading="lazy" decoding="async" alt="Console Today screen with children and staff counts and requests to answer"><span>Today</span></li>
+              <li><img src="img/owner/console-month-800.webp" srcset="img/owner/console-month-800.webp 800w, img/owner/console-month-1600.webp 1600w" sizes="(max-width: 900px) 78vw, 260px" width="800" height="500" loading="lazy" decoding="async" alt="Console month calendar with children expected by room and staff on shift"><span>Month</span></li>
+              <li><img src="img/owner/console-requests-800.webp" srcset="img/owner/console-requests-800.webp 800w, img/owner/console-requests-1600.webp 1600w" sizes="(max-width: 900px) 78vw, 260px" width="800" height="500" loading="lazy" decoding="async" alt="Console Requests inbox with Call, Text and Add to roster buttons"><span>Requests</span></li>
+            </ul>
+            <p class="note">The real console, shown with made-up example data.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ═══ Rates: one compact card ═══ -->
-    <section id="rates" class="sec" aria-labelledby="rates-title">
-      <div class="wrap">
-        <div class="rate-card">
-          <p class="card-band"><span>Rate card</span><span>Tyrone Dunn, Milwaukee</span></p>
-          <div class="rc-top">
-            <h2 class="sec-title" id="rates-title">What it costs</h2>
-            <dl class="rc-list">
-              <div class="rc-row rc-main"><dt>Custom website<small>Designed and coded from scratch</small></dt><dd><strong>$80</strong><small>one-time</small></dd></div>
-              <div class="rc-row"><dt>Your own domain<small>Price depends on the name</small></dt><dd><strong>At cost</strong><small>one-time</small></dd></div>
-              <div class="rc-row rc-pick"><dt><span class="rc-flag">Recommended</span>Updates and management<small>Changes anytime, you never touch the tech</small></dt><dd><strong>$15</strong><small>per month, optional</small></dd></div>
-            </dl>
+    <!-- ═══ 3D ═══ -->
+    <section class="sec wrap" id="three-d" aria-labelledby="three-title">
+      <header class="sec-head">
+        <p class="sec-num">03 / 3D and games</p>
+        <h2 class="h-sec" id="three-title">Start small, <em>shine big.</em></h2>
+        <p class="lede">Art for Lumen, my Roblox game, and scenes I model, light and render in Blender. Select any image to see it full size.</p>
+      </header>
+      <div class="figure3d" data-figure="models/figure.glb">
+        <div class="fig-stage">
+          <img class="fig-poster" src="img/figure-poster.webp" width="726" height="721" alt="" aria-hidden="true">
+          <div class="fig-modes" role="group" aria-label="Show the model as">
+            <button type="button" data-mode="tex" aria-pressed="true">Textured</button>
+            <button type="button" data-mode="clay" aria-pressed="false">Clay</button>
+            <button type="button" data-mode="wire" aria-pressed="false">Wireframe</button>
           </div>
-          <div class="rc-foot">
-            <ol class="steps">
-              <li><span class="step-n" aria-hidden="true">1</span>Tell me about your business</li>
-              <li><span class="step-n" aria-hidden="true">2</span>I build a free sample</li>
-              <li><span class="step-n" aria-hidden="true">3</span>You decide</li>
-            </ol>
-            <a class="btn btn-ink" href="#connect" data-subject="Website for my business">Get a free sample</a>
+        </div>
+        <div class="fig-text">
+          <p class="fig-k"><span class="dot" aria-hidden="true"></span>Live model</p>
+          <h3>Not a video. <em>Turn him.</em></h3>
+          <p>A character I put together in Blender, running live in your browser. Drag to turn him and move your cursor to move the light. Clay and Wireframe show the shape and the mesh underneath.</p>
+          <dl class="fig-stats">
+            <div><dt>Triangles</dt><dd data-stat="tris">13,400</dd></div>
+            <div><dt>File</dt><dd>351 KB</dd></div>
+            <div><dt>Made in</dt><dd>Blender</dd></div>
+          </dl>
+          <div class="fig-turn">
+            <button type="button" class="round" data-turn="-1" aria-label="Turn left"><svg aria-hidden="true" style="transform:scaleX(-1)"><use href="#i-arrow"/></svg></button>
+            <button type="button" class="round" data-turn="1" aria-label="Turn right"><svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
           </div>
         </div>
       </div>
-    </section>
-
-    <!-- ═══ 3D (the one ink section: renders read best on dark) ═══ -->
-    <section id="plates" class="sec sec-ink" aria-labelledby="plates-title">
-      <div class="wrap turn-grid">
-        <div class="turn-side">
-          <header class="turn-head">
-            <h2 class="sec-title" id="plates-title">3D work</h2>
-            <p class="sec-intro">Art for my Roblox game Lumen, and character renders I model, light and compose in Blender.</p>
-          </header>
-          <!-- Second 3D moment: the same model on a turntable. The poster is a still of this exact view. -->
-          <figure class="turntable" data-state="poster">
-            <div class="tt-stage">
-              <img class="tt-poster" src="img/turntable-poster.webp" width="1280" height="1280" alt="The caped Roblox-style hero model standing on a dark turntable" loading="lazy">
-              <canvas class="tt-3d" aria-hidden="true"></canvas>
-            </div>
-            <figcaption class="turn-notes"><span class="turn-hint">Scroll to turn it, or drag it.</span> 13,400 triangles, about 360 KB.</figcaption>
-            <div class="tt-views" role="group" aria-label="Model view" hidden>
-              <button type="button" data-view="tex" aria-pressed="true">Textured</button>
-              <button type="button" data-view="clay" aria-pressed="false">Clay</button>
-              <button type="button" data-view="wire" aria-pressed="false">Wireframe</button>
-            </div>
-            <div class="tt-controls">
-              <button type="button" class="tt-btn" data-turn="-1"><svg aria-hidden="true"><use href="#i-left"/></svg><span>Turn left</span></button>
-              <button type="button" class="tt-btn" data-turn="1"><span>Turn right</span><svg aria-hidden="true"><use href="#i-right"/></svg></button>
-            </div>
-          </figure>
-        </div>
-        <div class="renders" data-carousel>
-          <div class="renders-head">
-            <h3 class="gallery-title">Renders and game art</h3>
-            <div class="reel-ctrl">
-              <p class="reel-count" aria-live="polite"><span class="rc-now">1</span> / <span class="rc-all">11</span></p>
-              <button type="button" class="car-btn" data-dir="-1" aria-label="Previous render"><svg aria-hidden="true"><use href="#i-left"/></svg></button>
-              <button type="button" class="car-btn" data-dir="1" aria-label="Next render"><svg aria-hidden="true"><use href="#i-right"/></svg></button>
-            </div>
-          </div>
-          <div class="reel-view" role="region" aria-roledescription="carousel" aria-label="Renders. Select one to see it full size.">
-            <div class="reel-track plate-track">
-              <figure class="plate p-night" data-title="Lumen: Start Small, Shine Big" data-desc="Thumbnail for Lumen, my Roblox game." data-full="img/3d/lumen-thumbnail.webp" data-w="1672" data-h="941">
-                <button type="button" class="plate-btn" aria-label="Open image: Lumen game thumbnail"><img src="img/3d/lumen-thumbnail-sm.webp" width="960" height="540" alt="Lumen game thumbnail: a character holding a candle beside a glowing orb, with the words Start Small Shine Big" loading="lazy"></button>
-                <figcaption><span>Lumen</span><span>Roblox game thumbnail</span></figcaption>
-              </figure>
-              <figure class="plate p-night" data-title="Lumen game icon" data-desc="The icon for Lumen, my Roblox game." data-full="img/3d/lumen-icon.webp" data-w="1254" data-h="1254">
-                <button type="button" class="plate-btn" aria-label="Open image: Lumen game icon"><img src="img/3d/lumen-icon-sm.webp" width="960" height="960" alt="Lumen game icon: a glowing ringed orb over floating islands and the word Lumen" loading="lazy"></button>
-                <figcaption><span>Lumen</span><span>Game icon</span></figcaption>
-              </figure>
-
-              <figure class="plate p-bone p-cut" data-title="The Trio" data-desc="Fan-art character render in Blender: three characters posed as a group, rendered on a transparent background." data-full="img/3d/trio.webp" data-w="1920" data-h="1080">
-                <button type="button" class="plate-btn" aria-label="Open image: The Trio"><img src="img/3d/trio-sm.webp" width="960" height="540" alt="Three Roblox-style fan-art characters posed together, one reading a black notebook, one in a bear costume, one in a white mask" loading="lazy"></button>
-                <figcaption><span>Blender</span><span>The Trio</span></figcaption>
-              </figure>
-              <figure class="plate p-paper p-cut" data-title="Caped Figure" data-desc="Fan-art Blender render of a caped hero seen from behind, on a transparent background." data-full="img/3d/bat-shadow.webp" data-w="1920" data-h="1080">
-                <button type="button" class="plate-btn" aria-label="Open image: Caped Figure"><img src="img/3d/bat-shadow-sm.webp" width="960" height="540" alt="Dark caped Roblox-style hero seen from behind" loading="lazy"></button>
-                <figcaption><span>Blender</span><span>Caped Figure</span></figcaption>
-              </figure>
-
-              <figure class="plate " data-title="Library" data-desc="Fan-art Blender render: three characters among tall bookshelves, one climbing a ladder." data-full="img/3d/library.webp" data-w="1920" data-h="1080">
-                <button type="button" class="plate-btn" aria-label="Open image: Library"><img src="img/3d/library-sm.webp" width="960" height="540" alt="Three Roblox-style characters in a library with tall shelves and a ladder" loading="lazy"></button>
-                <figcaption><span>Blender</span><span>Library</span></figcaption>
-              </figure>
-              <figure class="plate " data-title="Mantel" data-desc="Fan-art Blender render: a caped hero sitting on a fireplace mantel between candles." data-full="img/3d/bat-desk.webp" data-w="1920" data-h="1080">
-                <button type="button" class="plate-btn" aria-label="Open image: Mantel"><img src="img/3d/bat-desk-sm.webp" width="960" height="540" alt="Roblox-style caped hero sitting on a mantel between two candles" loading="lazy"></button>
-                <figcaption><span>Blender</span><span>Mantel</span></figcaption>
-              </figure>
-
-              <figure class="plate " data-title="Graveyard" data-desc="Fan-art Blender render: a character walking between candlelit headstones, seen from above." data-full="img/3d/graveyard.webp" data-w="1920" data-h="1080">
-                <button type="button" class="plate-btn" aria-label="Open image: Graveyard"><img src="img/3d/graveyard-sm.webp" width="960" height="540" alt="Roblox-style character walking between headstones and candles, seen from above" loading="lazy"></button>
-                <figcaption><span>Blender</span><span>Graveyard</span></figcaption>
-              </figure>
-              <figure class="plate " data-title="Game Night" data-desc="High-impact game thumbnail using custom rig poses and layered compositing." data-full="img/3d/4ps.webp" data-w="1400" data-h="787">
-                <button type="button" class="plate-btn" aria-label="Open image: Game Night"><img src="img/3d/4ps-sm.webp" width="960" height="540" alt="Two Roblox characters gaming on a couch in a sunlit room" loading="lazy"></button>
-                <figcaption><span>Blender</span><span>Game Night</span></figcaption>
-              </figure>
-              <figure class="plate " data-title="Skatepark" data-desc="Self-taught 3D environment render: geometry, PBR materials, lighting, and post-processing in Blender." data-full="img/3d/7wm.webp" data-w="1600" data-h="900">
-                <button type="button" class="plate-btn" aria-label="Open image: Skatepark"><img src="img/3d/7wm-sm.webp" width="960" height="540" alt="Roblox characters skating a rail in a graffiti skatepark" loading="lazy"></button>
-                <figcaption><span>Blender</span><span>Skatepark</span></figcaption>
-              </figure>
-
-              <figure class="plate " data-title="Campsite" data-desc="Full environment scene built around Roblox characters: tents, a campfire and woodland lighting." data-full="img/3d/5wm.webp" data-w="1400" data-h="787">
-                <button type="button" class="plate-btn" aria-label="Open image: Campsite"><img src="img/3d/5wm-sm.webp" width="960" height="540" alt="Roblox characters at a campsite with tents and a campfire" loading="lazy"></button>
-                <figcaption><span>Blender</span><span>Campsite</span></figcaption>
-              </figure>
-              <figure class="plate " data-title="Old Town Road" data-desc="A character-and-horse composition pairing western styling with a basketball: rugged leather against a soft mint colorway." data-full="img/3d/oldtownroadhoops.webp" data-w="1400" data-h="787">
-                <button type="button" class="plate-btn" aria-label="Open image: Old Town Road"><img src="img/3d/oldtownroadhoops-sm.webp" width="960" height="540" alt="Cowboy character with a horse and a basketball" loading="lazy"></button>
-                <figcaption><span>Blender</span><span>Old Town Road</span></figcaption>
-              </figure>
-            </div>
-          </div>
-        </div>
+      <div class="lumen">
+        <figure class="tile"><button type="button" data-full="img/3d/lumen-thumbnail.webp" data-title="Lumen: Start Small, Shine Big" data-desc="Thumbnail for Lumen, my Roblox game."><img src="img/3d/lumen-thumbnail-sm.webp" srcset="img/3d/lumen-thumbnail-sm-480.webp 480w, img/3d/lumen-thumbnail-sm.webp 960w" sizes="(max-width: 760px) calc(100vw - 40px), 60vw" width="960" height="540" alt="Lumen game thumbnail: a character holding a candle beside a glowing orb, with the words Start Small Shine Big" loading="lazy" decoding="async"></button><figcaption><span>Lumen</span><span>Roblox game thumbnail</span></figcaption></figure>
+        <figure class="tile"><button type="button" data-full="img/3d/lumen-icon.webp" data-title="Lumen game icon" data-desc="The icon for Lumen, my Roblox game."><img src="img/3d/lumen-icon-sm.webp" srcset="img/3d/lumen-icon-sm-480.webp 480w, img/3d/lumen-icon-sm.webp 960w" sizes="(max-width: 760px) 70vw, 36vw" width="960" height="960" alt="Lumen game icon: a glowing ringed orb over floating islands" loading="lazy" decoding="async"></button><figcaption><span>Lumen</span><span>Game icon</span></figcaption></figure>
       </div>
+      <ul class="renders">
+        <li><figure class="tile"><button type="button" data-full="img/3d/7wm.webp" data-title="Skatepark" data-desc="Environment render: geometry, PBR materials, lighting and post-processing in Blender."><img src="img/3d/7wm-sm.webp" srcset="img/3d/7wm-sm-480.webp 480w, img/3d/7wm-sm.webp 960w" sizes="(max-width: 760px) 46vw, 420px" width="960" height="540" alt="Roblox characters skating a rail in a graffiti skatepark" loading="lazy" decoding="async"></button><figcaption><span>Skatepark</span><span>Blender</span></figcaption></figure></li>
+        <li><figure class="tile"><button type="button" data-full="img/3d/5wm.webp" data-title="Campsite" data-desc="An environment scene built around Roblox characters: tents, a campfire and woodland lighting."><img src="img/3d/5wm-sm.webp" srcset="img/3d/5wm-sm-480.webp 480w, img/3d/5wm-sm.webp 960w" sizes="(max-width: 760px) 46vw, 420px" width="960" height="540" alt="Roblox characters at a campsite with tents and a campfire" loading="lazy" decoding="async"></button><figcaption><span>Campsite</span><span>Blender</span></figcaption></figure></li>
+        <li><figure class="tile"><button type="button" data-full="img/3d/4ps.webp" data-title="Game Night" data-desc="A game thumbnail using custom rig poses and layered compositing."><img src="img/3d/4ps-sm.webp" srcset="img/3d/4ps-sm-480.webp 480w, img/3d/4ps-sm.webp 960w" sizes="(max-width: 760px) 46vw, 420px" width="960" height="540" alt="Two Roblox characters gaming on a couch in a sunlit room" loading="lazy" decoding="async"></button><figcaption><span>Game Night</span><span>Blender</span></figcaption></figure></li>
+        <li><figure class="tile"><button type="button" data-full="img/3d/library.webp" data-title="Library" data-desc="Fan-art render: three characters among tall bookshelves, one climbing a ladder."><img src="img/3d/library-sm.webp" srcset="img/3d/library-sm-480.webp 480w, img/3d/library-sm.webp 960w" sizes="(max-width: 760px) 46vw, 420px" width="960" height="540" alt="Three Roblox-style characters in a library with tall shelves and a ladder" loading="lazy" decoding="async"></button><figcaption><span>Library</span><span>Blender</span></figcaption></figure></li>
+        <li><figure class="tile"><button type="button" data-full="img/3d/graveyard.webp" data-title="Graveyard" data-desc="Fan-art render: a character walking between candlelit headstones, seen from above."><img src="img/3d/graveyard-sm.webp" srcset="img/3d/graveyard-sm-480.webp 480w, img/3d/graveyard-sm.webp 960w" sizes="(max-width: 760px) 46vw, 420px" width="960" height="540" alt="Roblox-style character walking between headstones and candles, seen from above" loading="lazy" decoding="async"></button><figcaption><span>Graveyard</span><span>Blender</span></figcaption></figure></li>
+        <li><figure class="tile"><button type="button" data-full="img/3d/bat-desk.webp" data-title="Mantel" data-desc="Fan-art render: a caped hero sitting on a fireplace mantel between candles."><img src="img/3d/bat-desk-sm.webp" srcset="img/3d/bat-desk-sm-480.webp 480w, img/3d/bat-desk-sm.webp 960w" sizes="(max-width: 760px) 46vw, 420px" width="960" height="540" alt="Roblox-style caped hero sitting on a mantel between two candles" loading="lazy" decoding="async"></button><figcaption><span>Mantel</span><span>Blender</span></figcaption></figure></li>
+        <li><figure class="tile"><button type="button" data-full="img/3d/oldtownroadhoops.webp" data-title="Old Town Road" data-desc="A character-and-horse composition pairing western styling with a basketball."><img src="img/3d/oldtownroadhoops-sm.webp" srcset="img/3d/oldtownroadhoops-sm-480.webp 480w, img/3d/oldtownroadhoops-sm.webp 960w" sizes="(max-width: 760px) 46vw, 420px" width="960" height="540" alt="Cowboy character with a horse and a basketball" loading="lazy" decoding="async"></button><figcaption><span>Old Town Road</span><span>Blender</span></figcaption></figure></li>
+        <li><figure class="tile"><button type="button" data-full="img/3d/trio.webp" data-title="The Trio" data-desc="Fan-art character render: three characters posed as a group."><img src="img/3d/trio-sm.webp" srcset="img/3d/trio-sm-480.webp 480w, img/3d/trio-sm.webp 960w" sizes="(max-width: 760px) 46vw, 420px" width="960" height="540" alt="Three Roblox-style fan-art characters posed together" loading="lazy" decoding="async"></button><figcaption><span>The Trio</span><span>Blender</span></figcaption></figure></li>
+        <li><figure class="tile"><button type="button" data-full="img/3d/bat-shadow.webp" data-title="Caped Figure" data-desc="Fan-art render of a caped hero seen from behind."><img src="img/3d/bat-shadow-sm.webp" srcset="img/3d/bat-shadow-sm-480.webp 480w, img/3d/bat-shadow-sm.webp 960w" sizes="(max-width: 760px) 46vw, 420px" width="960" height="540" alt="Dark caped Roblox-style hero seen from behind" loading="lazy" decoding="async"></button><figcaption><span>Caped Figure</span><span>Blender</span></figcaption></figure></li>
+      </ul>
     </section>
 
     <!-- ═══ About ═══ -->
-    <section id="origin" class="sec" aria-labelledby="origin-title">
-      <div class="wrap origin-grid">
-        <div class="origin-text">
-          <h2 class="sec-title" id="origin-title">About me</h2>
-          <p class="origin-lead">Senior year, I built a portfolio site before anyone told me to. I have been building ever since.</p>
-          <p>I'm from Milwaukee and taught myself HTML, CSS and JavaScript. Now I study Computer Science at Marquette, build websites for businesses across the city, make 3D art in Blender and Roblox, and run my streetwear brand, Lucent.</p>
+    <section class="sec wrap" id="about" aria-labelledby="about-title">
+      <header class="sec-head">
+        <p class="sec-num">04 / About</p>
+        <h2 class="h-sec" id="about-title">From Milwaukee, <em>self-taught.</em></h2>
+      </header>
+      <div class="about">
+        <div>
+          <p class="about-lead">Senior year, I built a portfolio site before anyone told me to. I have been building ever since.</p>
+          <p>I taught myself HTML, CSS and JavaScript. Now I study Digital Media and Computer Science at Marquette, build and maintain websites for businesses across the city, make 3D art in Blender and Roblox Studio, and run Lucent, my hand-painted streetwear brand.</p>
+          <p>I'm looking for an internship where I can ship real work with a team: web, software or 3D.</p>
         </div>
-        <dl class="origin-facts" aria-label="Quick facts">
-          <div><dt>Studying</dt><dd>Computer Science, Marquette '30</dd></div>
+        <dl class="facts">
+          <div><dt>Studying</dt><dd>Digital Media major, Computer Science minor. Marquette University, class of 2030</dd></div>
           <div><dt>Certified</dt><dd>Microsoft IT Help Desk Pro</dd></div>
-          <div><dt>Tools</dt><dd>JavaScript, Blender, Roblox Studio, Vercel</dd></div>
-          <div><dt>Status</dt><dd>Open for projects</dd></div>
+          <div><dt>Code</dt><dd>HTML, CSS, JavaScript, Vercel serverless functions, Stripe</dd></div>
+          <div><dt>3D</dt><dd>Blender, Roblox Studio</dd></div>
+          <div><dt>Brand</dt><dd>Lucent, founder and creative director</dd></div>
+          <div><dt>Status</dt><dd>Open to internships and projects</dd></div>
         </dl>
       </div>
     </section>
 
-    <!-- ═══ Contact (reply card) ═══ -->
-    <section id="connect" class="sec" aria-labelledby="connect-title">
-      <div class="wrap">
-        <header class="sec-head">
-          <h2 class="sec-title" id="connect-title">Start with a free sample</h2>
-          <p class="sec-intro">Tell me about your business, or ask about a render or a collab. I reply by email.</p>
-        </header>
-        <!-- Which live site is closest to yours: each type points at a real client site -->
-        <div class="closest">
-          <p class="closest-q" id="closest-q">What kind of business do you run?</p>
-          <div class="closest-chips" role="group" aria-labelledby="closest-q">
-            <button type="button" data-k="beauty" aria-pressed="false">Hair or beauty</button>
-            <button type="button" data-k="food" aria-pressed="false">Food or drinks</button>
-            <button type="button" data-k="care" aria-pressed="false">Childcare or services</button>
-            <button type="button" data-k="shop" aria-pressed="false">Shop or clothing</button>
-            <button type="button" data-k="guide" aria-pressed="false">Tours, guides or apps</button>
+    <!-- ═══ Contact ═══ -->
+    <section class="sec wrap" id="reach" aria-labelledby="reach-title">
+      <header class="sec-head">
+        <p class="sec-num">05 / Contact</p>
+        <h2 class="h-sec" id="reach-title">Let's <em>talk.</em></h2>
+      </header>
+      <div class="reach">
+        <div>
+          <p style="margin:0;color:var(--muted)">Email is fastest. I reply to every message.</p>
+          <a class="mail-big" href="mailto:tyrone.dunn8855@gmail.com">tyrone.dunn8855@gmail.com</a>
+          <div class="reach-row">
+            <button type="button" class="btn" data-copy="tyrone.dunn8855@gmail.com">Copy address</button>
+            <a class="btn" href="Tyrone_Dunn_Resume.pdf" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-doc"/></svg>Resume (PDF)</a>
           </div>
-          <div class="closest-out" aria-live="polite"></div>
+          <ul class="links">
+            <li><a href="https://instagram.com/hermesblankets" target="_blank" rel="noopener">Instagram<span>@hermesblankets</span></a></li>
+            <li><a href="https://github.com/tyronedunn8855" target="_blank" rel="noopener">GitHub<span>tyronedunn8855</span></a></li>
+            <li><a href="https://dot.cards/tyronedunn" target="_blank" rel="noopener">Contact card<span>dot.cards</span></a></li>
+          </ul>
         </div>
-        <div class="connect-grid">
-          <div class="reply-wrap">
-            <form class="reply-card" id="contact-form" novalidate>
-              <p class="card-band"><span>Reply card</span><span>No stamp needed</span></p>
-              <div class="rc-fields">
-                <div class="form-row">
-                  <div class="field">
-                    <label for="from_name">Your name</label>
-                    <input id="from_name" name="from_name" type="text" autocomplete="name" autocapitalize="words" enterkeyhint="next" maxlength="120" required aria-describedby="err-name">
-                    <p class="field-err" id="err-name"></p>
-                  </div>
-                  <div class="field">
-                    <label for="from_email">Your email</label>
-                    <input id="from_email" name="from_email" type="email" inputmode="email" autocomplete="email" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="next" maxlength="200" required aria-describedby="err-email">
-                    <p class="field-err" id="err-email"></p>
-                  </div>
-                </div>
-                <div class="field">
-                  <label for="subject">What's this about?</label>
-                  <select id="subject" name="subject">
-                    <option value="" disabled selected>Pick one</option>
-                    <option>Website for my business</option>
-                    <option>GFX commission</option>
-                    <option>Internship opportunity</option>
-                    <option>Collaboration</option>
-                    <option>General question</option>
-                  </select>
-                </div>
-                <div class="field">
-                  <label for="message">Message</label>
-                  <textarea id="message" name="message" required maxlength="4000" enterkeyhint="send" placeholder="Business name, what you sell, and what you want the site to do." aria-describedby="err-message"></textarea>
-                  <p class="field-err" id="err-message"></p>
-                </div>
-                <div id="form-status" role="status" aria-live="polite"></div>
-                <button type="submit" class="btn btn-ink btn-send" id="submit-btn"><span class="btn-label">Send message</span></button>
-              </div>
-            </form>
-            <div class="sent" id="form-sent" hidden tabindex="-1">
-              <svg class="sent-mark" viewBox="0 0 100 100" aria-hidden="true"><use href="#td"/></svg>
-              <h3>Sent. I will get back to you soon.</h3>
-              <p>I reply by email. If it is urgent, DM me on Instagram at @hermesblankets.</p>
-              <button type="button" class="btn btn-line" id="send-another">Send another message</button>
+        <div data-form-wrap>
+          <form class="form" novalidate>
+            <h3>Or send a message</h3>
+            <div class="row2">
+              <div class="field"><label for="f-name">Your name</label><input id="f-name" name="from_name" type="text" autocomplete="name" maxlength="120" required aria-describedby="e-name"><p class="err" id="e-name"></p></div>
+              <div class="field"><label for="f-email">Your email</label><input id="f-email" name="from_email" type="email" inputmode="email" autocomplete="email" autocapitalize="none" spellcheck="false" maxlength="200" required aria-describedby="e-email"><p class="err" id="e-email"></p></div>
             </div>
+            <div class="field"><label for="f-subject">What's this about?</label>
+              <select id="f-subject" name="subject">
+                <option>Internship opportunity</option>
+                <option>Website for my business</option>
+                <option>3D or GFX commission</option>
+                <option>Collaboration</option>
+                <option>General question</option>
+              </select>
+            </div>
+            <div class="field"><label for="f-msg">Message</label><textarea id="f-msg" name="message" maxlength="4000" required aria-describedby="e-msg"></textarea><p class="err" id="e-msg"></p></div>
+            <div class="hp" aria-hidden="true"><label for="f-web">Leave this empty</label><input id="f-web" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+            <p class="status" role="status" aria-live="polite"></p>
+            <div><button type="submit" class="btn btn-lit btn-lg">Send message</button></div>
+          </form>
+          <div class="sent" hidden tabindex="-1">
+            <h3>Sent. Thank you.</h3>
+            <p>I reply by email, usually within a day. If it is urgent, DM me on Instagram at @hermesblankets.</p>
+            <button type="button" class="btn" data-again>Send another message</button>
           </div>
-          <aside class="connect-side" aria-label="Other ways to reach me">
-            <h3 class="side-label">Or reach me directly</h3>
-            <a class="side-link" href="mailto:tyrone.dunn8855@gmail.com"><small>Email</small><span>tyrone.dunn8855@gmail.com</span></a>
-            <a class="side-link" href="https://instagram.com/hermesblankets" target="_blank" rel="noopener"><small>Instagram</small><span>@hermesblankets</span></a>
-            <a class="side-link" href="https://github.com/tyronedunn8855" target="_blank" rel="noopener"><small>Code</small><span>GitHub</span></a>
-            <a class="side-link" href="https://dot.cards/tyronedunn" target="_blank" rel="noopener"><small>Card</small><span>Contact card</span></a>
-          </aside>
         </div>
       </div>
     </section>
-
-    <!-- ═══ Colophon ═══ -->
-    <footer id="colophon">
-      <div class="wrap">
-        <img class="colo-logo" src="logo-reverse.svg" width="656" height="120" alt="Tyrone Dunn, websites and 3D, Milwaukee WI" loading="lazy">
-        <div class="colo-grid">
-          <div><h2>Colophon</h2><p>Written, designed, and coded by Tyrone Dunn without a template. Set in Archivo. The cover figure is a live model from Blender.</p></div>
-          <div><h2>Sections</h2><ul><li><a href="#work">Work</a></li><li><a href="#features">Features</a></li><li><a href="#owners">Owners</a></li><li><a href="#rates">Rates</a></li><li><a href="#plates">3D work</a></li><li><a href="#connect">Contact</a></li></ul></div>
-          <div><h2>Contact</h2><ul><li><a href="mailto:tyrone.dunn8855@gmail.com">tyrone.dunn8855@gmail.com</a></li><li><a href="https://instagram.com/hermesblankets" target="_blank" rel="noopener">IG @hermesblankets</a></li><li><a href="https://github.com/tyronedunn8855" target="_blank" rel="noopener">GitHub</a></li></ul></div>
-        </div>
-        <p class="colo-base"><span>Milwaukee, WI</span><button type="button" class="motion-toggle" aria-pressed="false">Turn motion off</button><a href="#top">Back to top</a></p>
-      </div>
-    </footer>
   </main>
 
-  <!-- Lightbox -->
-  <div id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lb-title" hidden>
-    <button id="lb-close" type="button" aria-label="Close"><svg aria-hidden="true"><use href="#i-close"/></svg></button>
-    <button id="lb-prev" type="button" aria-label="Previous image"><svg aria-hidden="true"><use href="#i-left"/></svg></button>
-    <button id="lb-next" type="button" aria-label="Next image"><svg aria-hidden="true"><use href="#i-right"/></svg></button>
-    <figure>
-      <div class="lb-frame"><img id="lb-img" src="data:," alt=""></div>
-      <figcaption><span id="lb-title"></span><span id="lb-fig"></span><p id="lb-desc"></p></figcaption>
-    </figure>
-  </div>
+  <footer class="wrap">
+    <a class="offer" href="websites">
+      <div><b>Own a business? A website is $80.</b><span>I build a free sample first. You pay only if you want it.</span></div>
+      <span class="go" aria-hidden="true"><svg><use href="#i-arrow"/></svg></span>
+    </a>
+    <div class="foot">
+      <span>© 2026 Tyrone Dunn · Milwaukee, WI</span>
+      <span>Designed and coded by hand. No template, no animation library.</span>
+      <button type="button" class="toggle sp" aria-pressed="false">Turn motion off</button>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
 
-  <!-- Motion: GSAP + ScrollTrigger + Lenis, pinned versions. If any of them fail to load, script.js
-       falls back to CSS-only entrances and every section stays readable. -->
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
-  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js" defer></script>
-  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3.12.1/dist/email.min.js" defer></script>
-  <script src="script.js" defer></script>
-  <script src="cursor.js" defer></script>
-  <!-- Live 3D. If three.js or the model can't load, the posters simply stay. -->
-  <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.169.0/examples/jsm/"}}</script>
-  <script type="module" src="hero3d.js"></script>
+  <dialog class="lb" aria-labelledby="lb-t">
+    <div class="lb-ctl">
+      <button type="button" data-lb="prev" aria-label="Previous image"><svg aria-hidden="true"><use href="#i-left"/></svg></button>
+      <button type="button" data-lb="next" aria-label="Next image"><svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+      <button type="button" data-lb="close" aria-label="Close"><svg aria-hidden="true"><use href="#i-close"/></svg></button>
+    </div>
+    <img src="data:," alt="">
+    <p class="lb-cap"><b id="lb-t"></b><span></span></p>
+  </dialog>
+
+  <script type="importmap">{"imports":{"three":"/vendor/three.module.min.js"}}</script>
+  <script src="app.js" defer></script>
+  <script src="orb.js" defer></script>
+  <script src="reel.js" defer></script>
+  <script type="module">
+    const el = document.querySelector('[data-figure]');
+    if (el) {
+      let started = false;
+      const go = () => { if (started) return; started = true; import('./figure.js').then((m) => m.mount(el)).catch(() => {}); };
+      const idle = window.requestIdleCallback || ((f) => setTimeout(f, 1200));
+      const soon = () => idle(go, { timeout: 4000 });
+      if (document.readyState === 'complete') soon(); else addEventListener('load', soon, { once: true });
+      new IntersectionObserver((e, o) => { if (e[0].isIntersecting) { o.disconnect(); go(); } }, { rootMargin: '900px 0px' }).observe(el);
+    }
+  </script>
 </body>
 </html>
