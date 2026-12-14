@@ -58,7 +58,12 @@ export default {
       body: JSON.stringify({ ...EMAILJS, accessToken: env.EMAILJS_PRIVATE_KEY,
         template_params: { from_name: f.from_name, from_email: f.from_email, subject: f.subject, message: f.message } })
     }).catch(() => null);
-    if (!r || !r.ok) return json(502, { ok: false, error: 'That did not send.' });
+    if (!r || !r.ok) {
+      // EmailJS's own reason (never contains the key), so a failed send can be diagnosed from the response or Vercel logs.
+      const why = r ? `emailjs ${r.status}: ${(await r.text().catch(() => '')).slice(0, 160)}` : 'emailjs unreachable';
+      console.error('[send]', why);
+      return json(502, { ok: false, error: 'That did not send.', why });
+    }
     return json(200, { ok: true });
   }
 };
