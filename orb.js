@@ -5,8 +5,10 @@
 (function () {
   'use strict';
   var root = document.documentElement;
-  var host = document.querySelector('[data-orb]');
+  // v4: the orb lives in the control room's Lumen channel and fills its pad ([data-orb-fill]).
+  var host = document.querySelector('[data-orb-fill]') || document.querySelector('[data-orb]');
   if (!host) return;
+  var fill = host.hasAttribute('data-orb-fill');
 
   var canvas = document.createElement('canvas');
   canvas.className = 'orb';
@@ -30,7 +32,7 @@
     ' vec2 uv=(gl_FragCoord.xy-.5*R)/R.y;',
     ' vec2 c=C.xy+(M-.5)*vec2(.06,.04);',            // the orb leans toward the pointer
     ' vec2 p=(uv-c)/C.z; float r=length(p);',
-    ' vec3 amber=vec3(1.,.70,.22), hot=vec3(1.,.93,.78), violet=vec3(.55,.36,1.);',
+    ' vec3 amber=vec3(1.,.70,.36), hot=vec3(1.,.93,.78), violet=vec3(.55,.36,1.);',
     ' vec3 col=vec3(0.); float al=0.;',
     // halo
     ' float halo=exp(-r*1.55)*.55+exp(-r*r*.9)*.35;',
@@ -82,6 +84,13 @@
   var name = host.querySelector('.hero-name');
   var geo = { x: 0, y: 0, rad: 0, size: 0 };
   function layout() {
+    if (fill) {
+      var w = host.clientWidth;
+      if (!w) return;
+      var fpx = Math.max(64, Math.round(w * Math.min(devicePixelRatio || 1, 2) * SCALE));
+      if (canvas.width !== fpx) { canvas.width = canvas.height = fpx; gl.viewport(0, 0, fpx, fpx); }
+      return;
+    }
     var hr = host.getBoundingClientRect();
     var best = null;
     var rects = [].map.call(name.querySelectorAll('span'), function (s) { return s.getBoundingClientRect(); });
@@ -141,9 +150,11 @@
   }
 
   host.prepend(canvas);
+  // a tap on the Lumen orb makes it flare (read by the shader as a brief pointer jump)
+  host.addEventListener('pointerdown', function (e) { var r = host.getBoundingClientRect(); tx = (e.clientX - r.left) / r.width; ty = 1 - (e.clientY - r.top) / r.height; kick(); });
   layout();
   // re-measure when the display font arrives (the name changes width) and on resize
-  if ('ResizeObserver' in window) { var ro = new ResizeObserver(function () { layout(); if (ready && root.classList.contains('still')) draw(performance.now()); }); [].forEach.call(name.querySelectorAll('span'), function (s) { ro.observe(s); }); ro.observe(host); }
+  if ('ResizeObserver' in window) { var ro = new ResizeObserver(function () { layout(); if (ready && root.classList.contains('still')) draw(performance.now()); }); if (name) [].forEach.call(name.querySelectorAll('span'), function (s) { ro.observe(s); }); ro.observe(host); }
   whenCompiled(function () {
     if (!setup()) { canvas.remove(); return; }
     ready = true; canvas.classList.add('on'); kick();

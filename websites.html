@@ -2,25 +2,28 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+  <script>try{if(localStorage.getItem('td-lights')==='on')document.documentElement.classList.add('lights')}catch(e){}</script>
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>$80 websites for Milwaukee businesses · Tyrone Dunn</title>
   <meta name="description" content="A custom website for your Milwaukee business: $80 to build, optional $15 a month for updates, and a free sample site before you pay anything.">
-  <meta name="theme-color" content="#0c0c0b">
+  <meta name="theme-color" content="#0a0b14">
   <link rel="canonical" href="https://tdunndev.vercel.app/websites">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://tdunndev.vercel.app/websites">
   <meta property="og:title" content="$80 websites for Milwaukee businesses">
   <meta property="og:description" content="Designed and coded from scratch, made for phones first. Free sample first.">
-  <meta property="og:image" content="https://tdunndev.vercel.app/og-card.jpg">
+  <meta property="og:image" content="https://tdunndev.vercel.app/img/og/websites.jpg">
+  <meta property="og:image:alt" content="$80 websites. Websites for local business. tdunndev.vercel.app">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://tdunndev.vercel.app/img/og/websites.jpg">
   <link rel="icon" href="favicon.ico" sizes="32x32">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
-  <link rel="preload" href="fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <style>html{background:#0c0c0b;color:#efeae0}</style>
-  <link rel="stylesheet" href="app.css">
+  <link rel="preload" href="/fonts/bigshoulders-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <style>html{background:#0a0b14;color:#ecebf3}</style>
+  <link rel="stylesheet" href="/app.css">
   <script>(function(d){d.classList.add('js');var s=false;try{s=localStorage.getItem('td-motion')==='off'}catch(e){}if(s||matchMedia('(prefers-reduced-motion: reduce)').matches)d.classList.add('still');setTimeout(function(){if(!window.__td)d.classList.remove('js')},2500);})(document.documentElement);</script>
 </head>
 <body>
@@ -29,28 +32,33 @@
     <symbol id="i-out" viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
     <symbol id="i-doc" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8zM14 3v5h5M9 13h6M9 17h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
     <symbol id="i-mail" viewBox="0 0 24 24"><path d="M4 6h16v12H4zM4 7l8 6 8-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-snd-off" viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4zM17 9l5 6m0-6-5 6" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+    <symbol id="i-snd-on" viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4zM17 8.5a5 5 0 0 1 0 7M19.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
   </svg>
 
   <a class="skip" href="#proof">Skip to the work</a>
-  <div class="lamp" aria-hidden="true"></div>
 
   <header class="bar">
-    <a class="mark" href="./" aria-label="Tyrone Dunn, home"><i aria-hidden="true"></i><span>Tyrone Dunn</span></a>
-    <nav class="nav" aria-label="Sections">
-      <a href="#proof">Live sites</a>
-      <a href="#can">What it can do</a>
-      <a href="#cost">Cost</a>
-      <a href="./">Portfolio</a>
-    </nav>
-    <div class="keep">
-      <a class="btn" href="Tyrone_Dunn_Resume.pdf" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-doc"/></svg>Resume</a>
-      <a class="btn btn-lit" href="mailto:tyrone.dunn8855@gmail.com?subject=Website%20for%20my%20business"><svg aria-hidden="true"><use href="#i-mail"/></svg>Email</a>
+    <div class="pill">
+      <a class="mark" href="/" aria-label="Tyrone Dunn, home"><i aria-hidden="true"></i><span>Tyrone Dunn</span></a>
+      <nav class="nav" aria-label="Sections">
+        <a href="#proof" data-scramble>Live sites</a>
+        <a href="#can" data-scramble>What it can do</a>
+        <a href="#cost" data-scramble>Cost</a>
+        <a href="/" data-scramble>Portfolio</a>
+      </nav>
+      <div class="keep">
+        <button type="button" class="btn lights" aria-pressed="false" aria-label="Lights on"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.6 10.8c.6.5 1 1.2 1 2V16h5.2v-.2c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <button type="button" class="btn sound" aria-pressed="false" aria-label="Sound"><svg class="s-off" aria-hidden="true"><use href="#i-snd-off"/></svg><svg class="s-on" aria-hidden="true"><use href="#i-snd-on"/></svg></button>
+        <a class="btn" href="/resume"><svg aria-hidden="true"><use href="#i-doc"/></svg>Resume</a>
+        <a class="btn btn-lit" href="mailto:tyrone.dunn8855@gmail.com?subject=Website%20for%20my%20business"><svg aria-hidden="true"><use href="#i-mail"/></svg>Email</a>
+      </div>
     </div>
   </header>
 
   <main id="top">
     <section class="hero wrap" aria-labelledby="w-title">
-      <ul class="kicker">
+      <ul class="readout">
         <li class="live">Taking new businesses</li>
         <li>Milwaukee and nearby</li>
       </ul>
@@ -71,10 +79,10 @@
         <p class="lede">Tap one to open the real site on your phone.</p>
       </header>
       <ul class="proof">
-        <li><a href="https://www.essencechildcare.com" target="_blank" rel="noopener"><div class="phone"><img src="img/sites/essence-mobile.webp" srcset="img/sites/essence-mobile-260.webp 260w, img/sites/essence-mobile.webp 520w" sizes="(max-width: 760px) 52vw, 310px" width="520" height="1125" alt="Essence of Childcare University on a phone" loading="lazy" decoding="async"></div><b>Essence of Childcare University</b><span>Childcare · tours and enrollment</span></a></li>
-        <li><a href="https://dawgcity.vercel.app" target="_blank" rel="noopener"><div class="phone"><img src="img/sites/dawgcity-mobile.webp" srcset="img/sites/dawgcity-mobile-260.webp 260w, img/sites/dawgcity-mobile.webp 520w" sizes="(max-width: 760px) 52vw, 310px" width="520" height="1125" alt="Dawg City on a phone" loading="lazy" decoding="async"></div><b>Dawg City</b><span>Food · menu and ordering</span></a></li>
-        <li><a href="https://kendidit.vercel.app" target="_blank" rel="noopener"><div class="phone"><img src="img/sites/kenya-mobile.webp" srcset="img/sites/kenya-mobile-260.webp 260w, img/sites/kenya-mobile.webp 520w" sizes="(max-width: 760px) 52vw, 310px" width="520" height="1125" alt="ken.didit on a phone" loading="lazy" decoding="async"></div><b>ken.didit</b><span>Hair · booking and deposits</span></a></li>
-        <li><a href="https://mariahhairpage.vercel.app" target="_blank" rel="noopener"><div class="phone"><img src="img/sites/mariah-mobile.webp" srcset="img/sites/mariah-mobile-260.webp 260w, img/sites/mariah-mobile.webp 520w" sizes="(max-width: 760px) 52vw, 310px" width="520" height="1125" alt="Mar Latrice Styles on a phone" loading="lazy" decoding="async"></div><b>Mar Latrice Styles</b><span>Salon · full menu and booking</span></a></li>
+        <li><a href="https://www.essencechildcare.com" target="_blank" rel="noopener"><div class="phone dev"><img src="/img/sites/essence-mobile.webp" srcset="/img/sites/essence-mobile-260.webp 260w, /img/sites/essence-mobile.webp 520w" sizes="(max-width: 760px) 52vw, 310px" width="520" height="1125" alt="Essence of Childcare University on a phone" loading="lazy" decoding="async"></div><b>Essence of Childcare University</b><span>Childcare · tours and enrollment</span></a></li>
+        <li><a href="https://dawgcity.vercel.app" target="_blank" rel="noopener"><div class="phone dev"><img src="/img/sites/dawgcity-mobile.webp" srcset="/img/sites/dawgcity-mobile-260.webp 260w, /img/sites/dawgcity-mobile.webp 520w" sizes="(max-width: 760px) 52vw, 310px" width="520" height="1125" alt="Dawg City on a phone" loading="lazy" decoding="async"></div><b>Dawg City</b><span>Food · menu and ordering</span></a></li>
+        <li><a href="https://kendidit.vercel.app" target="_blank" rel="noopener"><div class="phone dev"><img src="/img/sites/kenya-mobile.webp" srcset="/img/sites/kenya-mobile-260.webp 260w, /img/sites/kenya-mobile.webp 520w" sizes="(max-width: 760px) 52vw, 310px" width="520" height="1125" alt="ken.didit on a phone" loading="lazy" decoding="async"></div><b>ken.didit</b><span>Hair · booking and deposits</span></a></li>
+        <li><a href="https://mariahhairpage.vercel.app" target="_blank" rel="noopener"><div class="phone dev"><img src="/img/sites/mariah-mobile.webp" srcset="/img/sites/mariah-mobile-260.webp 260w, /img/sites/mariah-mobile.webp 520w" sizes="(max-width: 760px) 52vw, 310px" width="520" height="1125" alt="Mar Latrice Styles on a phone" loading="lazy" decoding="async"></div><b>Mar Latrice Styles</b><span>Salon · full menu and booking</span></a></li>
       </ul>
     </section>
 
@@ -172,7 +180,7 @@
   </main>
 
   <footer class="wrap">
-    <a class="offer" href="./">
+    <a class="offer" href="/">
       <div><b>See all my work.</b><span>Websites, owner tools, and 3D art for my Roblox game.</span></div>
       <span class="go" aria-hidden="true"><svg><use href="#i-arrow"/></svg></span>
     </a>
@@ -183,6 +191,7 @@
     </div>
   </footer>
 
-  <script src="app.js" defer></script>
+  <div class="cur" aria-hidden="true"></div>
+  <script src="/app.js" defer></script>
 </body>
 </html>

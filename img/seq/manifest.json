@@ -1,0 +1,9 @@
+{
+ "count": 120,
+ "start": 1,
+ "pad": 4,
+ "pattern": "frame-{i}.webp",
+ "width": 1280,
+ "height": 720,
+ "title": "Into the light"
+}

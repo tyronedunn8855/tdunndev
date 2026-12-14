@@ -2,32 +2,36 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+  <script>try{if(localStorage.getItem('td-lights')==='on')document.documentElement.classList.add('lights')}catch(e){}</script>
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Page not found · Tyrone Dunn</title>
   <meta name="robots" content="noindex">
-  <meta name="theme-color" content="#0c0c0b">
+  <meta name="theme-color" content="#0a0b14">
   <link rel="icon" href="/favicon.ico" sizes="32x32">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <style>html{background:#0c0c0b;color:#efeae0}</style>
+  <style>html{background:#0a0b14;color:#ecebf3}</style>
   <link rel="stylesheet" href="/app.css">
 </head>
 <body>
   <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
-    <symbol id="i-doc" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8zM14 3v5h5M9 13h6M9 17h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-    <symbol id="i-mail" viewBox="0 0 24 24"><path d="M4 6h16v12H4zM4 7l8 6 8-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-doc" viewBox="0 0 24 24"><path d="M14 3H6v18h12V7zM14 3v4h4M9 13h6M9 17h6" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><path d="M4 6h16v12H4zM4 7l8 6 8-6" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
   </svg>
   <header class="bar edge">
-    <a class="mark" href="/" aria-label="Tyrone Dunn, home"><i aria-hidden="true"></i><span>Tyrone Dunn</span></a>
-    <div class="keep">
-      <a class="btn" href="/Tyrone_Dunn_Resume.pdf" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-doc"/></svg>Resume</a>
-      <a class="btn btn-lit" href="mailto:tyrone.dunn8855@gmail.com"><svg aria-hidden="true"><use href="#i-mail"/></svg>Email</a>
+    <div class="pill">
+      <a class="mark" href="/" aria-label="Tyrone Dunn, home"><i aria-hidden="true"></i><span>Tyrone Dunn</span></a>
+      <div class="keep">
+        <button type="button" class="btn lights" aria-pressed="false" aria-label="Lights on"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.6 10.8c.6.5 1 1.2 1 2V16h5.2v-.2c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <a class="btn" href="/resume"><svg aria-hidden="true"><use href="#i-doc"/></svg>Resume</a>
+        <a class="btn btn-lit" href="mailto:tyrone.dunn8855@gmail.com"><svg aria-hidden="true"><use href="#i-mail"/></svg>Email</a>
+      </div>
     </div>
   </header>
-  <main class="hero wrap" style="min-height:100dvh">
-    <p class="sec-num">404</p>
-    <h1 class="price-hero">Nothing <em>here.</em></h1>
-    <p class="lede">That page moved or never existed.</p>
-    <div class="reach-row"><a class="btn btn-lit btn-lg" href="/">Go to the portfolio</a><a class="btn btn-lg" href="/websites">$80 websites</a></div>
+  <main class="lost wrap">
+    <p class="sec-num">404 · Frame missing</p>
+    <h1 class="price-hero">Over&shy;exposed.</h1>
+    <p class="lede">This print never developed. The page moved or never existed.</p>
+    <div class="reach-row" style="margin-top:28px"><a class="btn btn-lit btn-lg" href="/">Back to the darkroom</a><a class="btn btn-lg" href="/#control">Play Lumen</a><a class="btn btn-lg" href="/websites">$80 websites</a></div>
   </main>
 </body>
 </html>
