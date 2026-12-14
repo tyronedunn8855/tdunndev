@@ -48,7 +48,7 @@
   };
 
   /* ── Cloudflare Turnstile: paste the site key here once the widget exists (Cloudflare > Turnstile). Empty = off. ── */
-  var TURNSTILE_SITEKEY = '';
+  var TURNSTILE_SITEKEY = '0x4AAAAAAGvto_x9WAqRvGLx';
   if (TURNSTILE_SITEKEY) {
     window.__tsReady = function () {
       document.querySelectorAll('[data-form-wrap] form, [data-req] form').forEach(function (form) {
