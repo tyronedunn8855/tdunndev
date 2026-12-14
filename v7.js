@@ -38,7 +38,9 @@
       return fetch('/api/send', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) })
         .then(function (r) {
           if (r.ok) return;
-          if (r.status === 404 || r.status === 405 || r.status >= 500) return guard.direct(params); // no server, not set up, or it failed: send from the browser
+          // Browser fallback only where there is no server (local preview: 404/405/501) or it is not set up (503).
+          // A real failure (502) is shown to the visitor, so every live email passes the server's checks.
+          if (r.status === 404 || r.status === 405 || r.status === 501 || r.status === 503) return guard.direct(params);
           return r.json().catch(function () { return {}; }).then(function (j) {
             var e = new Error(j.error || r.status); e.user = j.error; throw e;
           });
