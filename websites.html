@@ -20,6 +20,7 @@
   <meta name="twitter:image" content="https://tdunndev.vercel.app/img/og/websites.jpg">
   <link rel="icon" href="favicon.ico" sizes="32x32">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="/site.webmanifest">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="preload" href="/fonts/bigshoulders-latin.woff2" as="font" type="font/woff2" crossorigin>
   <style>html{background:#0a0b14;color:#ecebf3}</style>
@@ -51,7 +52,8 @@
         <button type="button" class="btn lights" aria-pressed="false" aria-label="Lights on"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.6 10.8c.6.5 1 1.2 1 2V16h5.2v-.2c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
         <button type="button" class="btn sound" aria-pressed="false" aria-label="Sound"><svg class="s-off" aria-hidden="true"><use href="#i-snd-off"/></svg><svg class="s-on" aria-hidden="true"><use href="#i-snd-on"/></svg></button>
         <a class="btn" href="/resume"><svg aria-hidden="true"><use href="#i-doc"/></svg>Resume</a>
-        <a class="btn btn-lit" href="mailto:tyrone.dunn8855@gmail.com?subject=Website%20for%20my%20business"><svg aria-hidden="true"><use href="#i-mail"/></svg>Email</a>
+        <a class="btn btn-lit" href="#start"><span class="w-xs">Free </span>sample</a>
+        <button type="button" class="btn menu-btn" aria-label="Menu" aria-haspopup="dialog" aria-expanded="false" aria-controls="site-menu"><i aria-hidden="true"></i><i aria-hidden="true"></i></button>
       </div>
     </div>
   </header>
@@ -139,41 +141,77 @@
       <header class="sec-head">
         <p class="sec-num">Start</p>
         <h2 class="h-sec" id="start-title">Get your <em>free sample.</em></h2>
+        <p class="lede">Four short steps, about a minute. Nothing is charged here: you see your sample before you pay anything.</p>
       </header>
-      <div class="reach">
-        <div>
-          <fieldset class="chips">
-            <legend>What kind of business do you run?</legend>
-            <button type="button" data-k="beauty" aria-pressed="false">Hair or beauty</button>
-            <button type="button" data-k="food" aria-pressed="false">Food or drinks</button>
-            <button type="button" data-k="care" aria-pressed="false">Childcare or services</button>
-            <button type="button" data-k="shop" aria-pressed="false">Shop or clothing</button>
-            <button type="button" data-k="other" aria-pressed="false">Something else</button>
+      <div class="req" data-req>
+        <form class="req-form" novalidate aria-label="Website request">
+          <fieldset class="rq is-open" data-step="1">
+            <legend><span class="rq-n" aria-hidden="true">1</span><span class="rq-t">Your business</span><span class="rq-sum"></span></legend>
+            <button type="button" class="rq-change">Change<span class="sr"> your business</span></button>
+            <div class="rq-body">
+              <fieldset class="opts" aria-describedby="e-kind"><legend>What kind of business do you run?</legend><label class="opt"><input type="radio" name="kind" value="Hair or beauty" data-k="beauty"><span>Hair or beauty</span></label><label class="opt"><input type="radio" name="kind" value="Food or drinks" data-k="food"><span>Food or drinks</span></label><label class="opt"><input type="radio" name="kind" value="Childcare or services" data-k="care"><span>Childcare or services</span></label><label class="opt"><input type="radio" name="kind" value="Shop or clothing" data-k="shop"><span>Shop or clothing</span></label><label class="opt"><input type="radio" name="kind" value="Something else" data-k="other"><span>Something else</span></label></fieldset>
+              <p class="closest" aria-live="polite"></p>
+              <p class="err" id="e-kind"></p>
+              <div class="rq-foot"><button type="button" class="btn btn-lg rq-next">Next: what it should do</button></div>
+            </div>
           </fieldset>
-          <p class="closest" aria-live="polite"></p>
+          <fieldset class="rq" data-step="2">
+            <legend><span class="rq-n" aria-hidden="true">2</span><span class="rq-t">What it should do</span><span class="rq-sum"></span></legend>
+            <button type="button" class="rq-change">Change<span class="sr"> what it should do</span></button>
+            <div class="rq-body">
+              <p class="rq-hint">Pick anything you want. Not sure? Skip it and I'll suggest what fits.</p>
+              <div class="feat-groups"><fieldset class="opts"><legend>Get booked</legend><label class="opt"><input type="checkbox" name="feat" value="Booking calendar"><span>Booking calendar</span></label><label class="opt"><input type="checkbox" name="feat" value="Owner panel"><span>Owner panel</span></label><label class="opt"><input type="checkbox" name="feat" value="Deposits"><span>Deposits</span></label></fieldset><fieldset class="opts"><legend>Get found</legend><label class="opt"><input type="checkbox" name="feat" value="Search and share setup"><span>Search and share setup</span></label><label class="opt"><input type="checkbox" name="feat" value="Fast on phones"><span>Fast on phones</span></label></fieldset><fieldset class="opts"><legend>Show your work</legend><label class="opt"><input type="checkbox" name="feat" value="Photo gallery"><span>Photo gallery</span></label><label class="opt"><input type="checkbox" name="feat" value="Menu or price list"><span>Menu or price list</span></label><label class="opt"><input type="checkbox" name="feat" value="A logo"><span>A logo</span></label></fieldset><fieldset class="opts"><legend>Hear from customers</legend><label class="opt"><input type="checkbox" name="feat" value="Contact or lead form"><span>Contact or lead form</span></label><label class="opt"><input type="checkbox" name="feat" value="Call, text and directions bar"><span>Call, text and directions bar</span></label><label class="opt"><input type="checkbox" name="feat" value="Open or closed, live"><span>Open or closed, live</span></label></fieldset></div>
+              <div class="rq-foot"><button type="button" class="btn btn-lg rq-next">Next: extras</button></div>
+            </div>
+          </fieldset>
+          <fieldset class="rq" data-step="3">
+            <legend><span class="rq-n" aria-hidden="true">3</span><span class="rq-t">Extras</span><span class="rq-sum"></span></legend>
+            <button type="button" class="rq-change">Change<span class="sr"> extras</span></button>
+            <div class="rq-body">
+              <fieldset class="opts"><legend>Your own domain, like yourbusiness.com</legend><label class="opt"><input type="radio" name="domain" value="Yes, set one up"><span>Yes, set one up <small>at cost</small></span></label><label class="opt"><input type="radio" name="domain" value="I already have one"><span>I already have one</span></label><label class="opt"><input type="radio" name="domain" value="Not now" checked><span>Not now</span></label></fieldset>
+              <fieldset class="opts"><legend>Updates and management</legend><label class="opt"><input type="radio" name="updates" value="Yes, I text you changes"><span>Yes, I text you changes <small>$15 a month</small></span></label><label class="opt"><input type="radio" name="updates" value="No, just the site" checked><span>No, just the site</span></label><label class="opt"><input type="radio" name="updates" value="Decide later"><span>Decide later</span></label></fieldset>
+              <div class="rq-foot"><button type="button" class="btn btn-lg rq-next">Next: your details</button></div>
+            </div>
+          </fieldset>
+          <fieldset class="rq" data-step="4">
+            <legend><span class="rq-n" aria-hidden="true">4</span><span class="rq-t">Your details</span><span class="rq-sum"></span></legend>
+            <button type="button" class="rq-change">Change<span class="sr"> your details</span></button>
+            <div class="rq-body">
+              <div class="row2">
+                <div class="field"><label for="f-name">Your name</label><input id="f-name" name="from_name" type="text" autocomplete="name" maxlength="120" required aria-describedby="e-name"><p class="err" id="e-name"></p></div>
+                <div class="field"><label for="f-email">Your email</label><input id="f-email" name="from_email" type="email" inputmode="email" autocomplete="email" autocapitalize="none" spellcheck="false" maxlength="200" required aria-describedby="e-email"><p class="err" id="e-email"></p></div>
+              </div>
+              <div class="field"><label for="f-biz">Business name <span class="opt-l">(optional)</span></label><input id="f-biz" name="business" type="text" autocomplete="organization" maxlength="160"></div>
+              <div class="field"><label for="f-msg">Anything else? <span class="opt-l">(optional)</span></label><textarea id="f-msg" name="message" maxlength="4000" placeholder="What you sell, your Instagram, a site you like, or what customers ask you most."></textarea></div>
+              <div class="hp" aria-hidden="true"><label for="f-web">Leave this empty</label><input id="f-web" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+              <p class="status" role="status" aria-live="polite"></p>
+              <div class="rq-foot"><button type="submit" class="btn btn-lit btn-lg">Send my request</button><span class="rq-hint">Free. No payment info needed.</span></div>
+            </div>
+          </fieldset>
+        </form>
+        <div class="req-side">
+          <aside class="req-sum" aria-labelledby="sum-t">
+            <h3 id="sum-t">Your request</h3>
+            <dl>
+              <div><dt>Business</dt><dd data-s="kind">Not picked yet</dd></div>
+              <div><dt>Features</dt><dd data-s="feat">I'll suggest some</dd></div>
+              <div><dt>Free sample</dt><dd>$0</dd></div>
+              <div><dt>If you keep it</dt><dd>$80 one time</dd></div>
+              <div data-s-row="domain" hidden><dt>Your own domain</dt><dd>At cost</dd></div>
+              <div data-s-row="updates" hidden><dt>Updates</dt><dd>$15 a month</dd></div>
+            </dl>
+            <p class="req-due"><span>Due today</span><b>$0</b></p>
+            <p class="req-note">You pay only after you've seen your sample and want to keep it.</p>
+          </aside>
           <ul class="links">
-            <li><a href="mailto:tyrone.dunn8855@gmail.com?subject=Website%20for%20my%20business">Email<span>tyrone.dunn8855@gmail.com</span></a></li>
+            <li><a href="mailto:tyrone.dunn8855@gmail.com?subject=Website%20for%20my%20business">Rather email?<span>tyrone.dunn8855@gmail.com</span></a></li>
             <li><a href="https://instagram.com/hermesblankets" target="_blank" rel="noopener">Instagram<span>@hermesblankets</span></a></li>
           </ul>
         </div>
-        <div data-form-wrap>
-          <form class="form" novalidate>
-            <h3>Tell me about it</h3>
-            <div class="row2">
-              <div class="field"><label for="f-name">Your name</label><input id="f-name" name="from_name" type="text" autocomplete="name" maxlength="120" required aria-describedby="e-name"><p class="err" id="e-name"></p></div>
-              <div class="field"><label for="f-email">Your email</label><input id="f-email" name="from_email" type="email" inputmode="email" autocomplete="email" autocapitalize="none" spellcheck="false" maxlength="200" required aria-describedby="e-email"><p class="err" id="e-email"></p></div>
-            </div>
-            <input type="hidden" id="f-subject" value="Website for my business">
-            <div class="field"><label for="f-msg">Your business</label><textarea id="f-msg" name="message" maxlength="4000" required aria-describedby="e-msg" placeholder="Business name, what you sell, and what you want the site to do."></textarea><p class="err" id="e-msg"></p></div>
-            <div class="hp" aria-hidden="true"><label for="f-web">Leave this empty</label><input id="f-web" name="website" type="text" tabindex="-1" autocomplete="off"></div>
-            <p class="status" role="status" aria-live="polite"></p>
-            <div><button type="submit" class="btn btn-lit btn-lg">Send</button></div>
-          </form>
-          <div class="sent" hidden tabindex="-1">
-            <h3>Got it. Thank you.</h3>
-            <p>I reply by email, usually within a day, to set up your free sample.</p>
-            <button type="button" class="btn" data-again>Send another message</button>
-          </div>
+        <div class="sent" hidden tabindex="-1">
+          <h3>Got it. Thank you.</h3>
+          <p>I reply by email, usually within a day, to set up your free sample.</p>
+          <button type="button" class="btn" data-again>Send another request</button>
         </div>
       </div>
     </section>
@@ -186,6 +224,7 @@
     </a>
     <div class="foot">
       <span>© 2026 Tyrone Dunn · Milwaukee, WI</span>
+      <span class="foot-legal"><a href="/gallery">Gallery</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a></span>
       <button type="button" class="toggle sp" aria-pressed="false">Turn motion off</button>
       <a href="#top">Back to top</a>
     </div>
@@ -193,5 +232,7 @@
 
   <div class="cur" aria-hidden="true"></div>
   <script src="/app.js" defer></script>
+  <dialog class="menu" id="site-menu" aria-label="Menu"><i class="menu-door top" aria-hidden="true"></i><i class="menu-door bot" aria-hidden="true"></i><div class="menu-in"><div class="menu-top"><a class="mark" href="/" aria-label="Tyrone Dunn, home"><i aria-hidden="true"></i><span>Tyrone Dunn</span></a><button type="button" class="menu-x" aria-label="Close menu"><i aria-hidden="true"></i><i aria-hidden="true"></i></button></div><nav aria-label="Menu"><ul class="menu-list"><li><a href="/#work" style="--i:0"><b>Work</b><small>Five live sites</small></a></li><li><a href="/gallery" style="--i:1"><b>Gallery</b><small>3D and screens</small></a></li><li><a href="/websites" style="--i:2"><b>$80 sites</b><small>For your business</small></a></li><li><a href="/#about" style="--i:3"><b>About</b><small>Milwaukee</small></a></li><li><a href="/resume" style="--i:4"><b>Resume</b><small>One page</small></a></li><li><a href="/#reach" style="--i:5"><b>Contact</b><small>Send a note</small></a></li></ul></nav><div class="menu-foot"><a href="mailto:tyrone.dunn8855@gmail.com">Email me</a><a href="https://instagram.com/hermesblankets" target="_blank" rel="noopener">Instagram</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a></div></div></dialog>
+  <script src="/v7.js" defer></script>
 </body>
 </html>

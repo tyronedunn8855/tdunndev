@@ -20,6 +20,7 @@
   <meta name="twitter:image" content="https://tdunndev.vercel.app/img/og/home.jpg">
   <link rel="icon" href="/favicon.ico" sizes="32x32">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="/site.webmanifest">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preload" href="/fonts/bigshoulders-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/martianmono-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -79,6 +80,7 @@
         <button type="button" class="btn sound" aria-pressed="false" aria-label="Sound"><svg class="s-off" aria-hidden="true"><use href="#i-snd-off"/></svg><svg class="s-on" aria-hidden="true"><use href="#i-snd-on"/></svg></button>
         <a class="btn" href="/resume"><svg aria-hidden="true"><use href="#i-doc"/></svg>Resume</a>
         <a class="btn btn-lit" href="mailto:tyrone.dunn8855@gmail.com"><svg aria-hidden="true"><use href="#i-mail"/></svg>Email</a>
+        <button type="button" class="btn menu-btn" aria-label="Menu" aria-haspopup="dialog" aria-expanded="false" aria-controls="site-menu"><i aria-hidden="true"></i><i aria-hidden="true"></i></button>
       </div>
     </div>
   </header>
@@ -88,13 +90,14 @@
     <section class="hero" aria-labelledby="hero-name" data-hero>
       <div class="hero-pin">
         <div class="table" aria-hidden="true">
-          <figure class="tp tp-lead" style="--x:50%;--y:17%;--w:31vw;--r:-4deg"><img src="/img/prints/essence-storefront-1200.webp" srcset="/img/prints/essence-storefront-420.webp 420w, /img/prints/essence-storefront-900.webp 900w, /img/prints/essence-storefront-1200.webp 1200w" sizes="100vw" width="1200" height="766" alt="" fetchpriority="high"><figcaption><span>1A</span><span>Essence</span></figcaption><i class="dim"></i></figure>
-          <figure class="tp" style="--x:76%;--y:50%;--w:20vw;--r:6deg"><img src="/img/prints/dawg-hero-900.webp" srcset="/img/prints/dawg-hero-420.webp 420w, /img/prints/dawg-hero-900.webp 900w" sizes="(max-width: 860px) 44vw, 20vw" width="900" height="587" alt=""><figcaption><span>2A</span><span>Dawg City</span></figcaption><i class="dim"></i></figure>
-          <figure class="tp" style="--x:85%;--y:9%;--w:12vw;--r:9deg"><img src="/img/prints/mariah-work3-420.webp" width="420" height="560" alt=""><figcaption><span>4A</span><span>Mar Latrice</span></figcaption><i class="dim"></i></figure>
-          <figure class="tp" style="--x:40%;--y:60%;--w:11vw;--r:-8deg"><img src="/img/prints/kenya-owner-420.webp" width="420" height="706" alt=""><figcaption><span>3A</span><span>ken.didit</span></figcaption><i class="dim"></i></figure>
-          <figure class="tp" style="--x:62%;--y:66%;--w:10vw;--r:-2deg"><img src="/img/prints/dawg-loaded-420.webp" width="420" height="527" alt=""><figcaption><span>2B</span><span>Dawg City</span></figcaption><i class="dim"></i></figure>
+          <figure class="tp tp-lead" style="--x:50%;--y:17%;--w:31vw;--r:-4deg" data-inside="/img/sites/essence-desktop-800.webp"><img src="/img/prints/essence-storefront-1200.webp" srcset="/img/prints/essence-storefront-420.webp 420w, /img/prints/essence-storefront-900.webp 900w, /img/prints/essence-storefront-1200.webp 1200w" sizes="100vw" width="1200" height="766" alt="" fetchpriority="high"><figcaption><span>1A</span><span>Essence</span></figcaption><i class="dim"></i></figure>
+          <figure class="tp" style="--x:76%;--y:50%;--w:20vw;--r:6deg" data-inside="/img/sites/dawgcity-desktop-800.webp"><img src="/img/prints/dawg-hero-900.webp" srcset="/img/prints/dawg-hero-420.webp 420w, /img/prints/dawg-hero-900.webp 900w" sizes="(max-width: 860px) 44vw, 20vw" width="900" height="587" alt=""><figcaption><span>2A</span><span>Dawg City</span></figcaption><i class="dim"></i></figure>
+          <figure class="tp" style="--x:85%;--y:9%;--w:12vw;--r:9deg" data-inside="/img/sites/mariah-mobile-260.webp"><img src="/img/prints/mariah-work3-420.webp" width="420" height="560" alt=""><figcaption><span>4A</span><span>Mar Latrice</span></figcaption><i class="dim"></i></figure>
+          <figure class="tp" style="--x:40%;--y:60%;--w:11vw;--r:-8deg" data-inside="/img/sites/kenya-mobile-260.webp"><img src="/img/prints/kenya-owner-420.webp" width="420" height="706" alt=""><figcaption><span>3A</span><span>ken.didit</span></figcaption><i class="dim"></i></figure>
+          <figure class="tp" style="--x:62%;--y:66%;--w:10vw;--r:-2deg" data-inside="/img/sites/dawgcity-mobile-260.webp"><img src="/img/prints/dawg-loaded-420.webp" width="420" height="527" alt=""><figcaption><span>2B</span><span>Dawg City</span></figcaption><i class="dim"></i></figure>
           <p class="lift-cap"><span>Frame 1A</span><b>Essence of Childcare University</b><span>Childcare center, Milwaukee</span></p>
         </div>
+        <p class="cue" aria-hidden="true"><i></i><span>Scroll</span></p>
         <div class="hero-copy wrap">
           <ul class="readout">
             <li class="live">Open to internships</li>
@@ -105,7 +108,7 @@
           <div class="hero-row">
             <p class="hero-say rv">I design and code websites that <b>real Milwaukee businesses</b> run every day, and make 3D art for my Roblox game, Lumen.</p>
             <div class="hero-act rv" style="--d:1">
-              <a class="btn btn-lit btn-lg" href="#work">See the work</a>
+              <a class="btn btn-lg" href="#work">See the work</a>
               <a class="btn btn-lg" href="#reach">Get in touch</a>
             </div>
           </div>
@@ -135,7 +138,7 @@
           <div class="film-tints" aria-hidden="true"><i style="--c:#ff7346;--c2:#ffc53d;--c3:#0a7482"></i><i style="--c:#e3292b;--c2:#f4ba12;--c3:#5e0a0d"></i><i style="--c:#8c66ce;--c2:#bfa2ea;--c3:#4f3386"></i><i style="--c:#c2a27c;--c2:#ede4d6;--c3:#5f554b"></i><i style="--c:#f07a4a;--c2:#1c2321;--c3:#c2441c"></i></div>
           <ol class="film-list">
             <li class="film-item" style="--b:#ffb08f"><p class="film-l" aria-hidden="true"><span>Essence</span></p><a class="film-phone" href="/work/essence" data-cursor="open" data-snd="shutter"><span class="phone"><img src="/img/sites/essence-mobile.webp" srcset="/img/sites/essence-mobile-260.webp 260w, /img/sites/essence-mobile.webp 520w" sizes="(max-width: 860px) 52vw, 280px" width="520" height="1125" alt="Essence of Childcare University on a phone" loading="lazy" decoding="async"></span><span class="sr">Essence of Childcare University. Open the case study.</span></a><div class="film-r" aria-hidden="true"><b>1A</b><span>Childcare center, Milwaukee</span><span class="film-up"><i></i>Updated Dec 13, 2026</span><span class="film-go">Tap the phone to open</span></div></li>
-            <li class="film-item" style="--b:#ff7a6e"><p class="film-l" aria-hidden="true"><span>Dawg</span> <span>City</span></p><a class="film-phone" href="/work/dawgcity" data-cursor="open" data-snd="shutter"><span class="phone"><img src="/img/sites/dawgcity-mobile.webp" srcset="/img/sites/dawgcity-mobile-260.webp 260w, /img/sites/dawgcity-mobile.webp 520w" sizes="(max-width: 860px) 52vw, 280px" width="520" height="1125" alt="Dawg City on a phone" loading="lazy" decoding="async"></span><span class="sr">Dawg City. Open the case study.</span></a><div class="film-r" aria-hidden="true"><b>2A</b><span>Hot dog stand, 3rd Street Market Hall</span><span class="film-up"><i></i>Updated Dec 7, 2026</span><span class="film-go">Tap the phone to open</span></div></li>
+            <li class="film-item" style="--b:#ff7a6e"><p class="film-l" aria-hidden="true"><span>Dawg</span> <span>City</span></p><a class="film-phone" href="/work/dawgcity" data-cursor="open" data-snd="shutter"><span class="phone"><img src="/img/sites/dawgcity-mobile.webp" srcset="/img/sites/dawgcity-mobile-260.webp 260w, /img/sites/dawgcity-mobile.webp 520w" sizes="(max-width: 860px) 52vw, 280px" width="520" height="1125" alt="Dawg City on a phone" loading="lazy" decoding="async"></span><span class="sr">Dawg City. Open the case study.</span></a><div class="film-r" aria-hidden="true"><b>2A</b><span>Hot dog stand, 3rd Street Market Hall</span><span class="film-up"><i></i>Updated Dec 14, 2026</span><span class="film-go">Tap the phone to open</span></div></li>
             <li class="film-item" style="--b:#cdb6f2"><p class="film-l" aria-hidden="true"><span>ken.</span><span>didit</span></p><a class="film-phone" href="/work/kendidit" data-cursor="open" data-snd="shutter"><span class="phone"><img src="/img/sites/kenya-mobile.webp" srcset="/img/sites/kenya-mobile-260.webp 260w, /img/sites/kenya-mobile.webp 520w" sizes="(max-width: 860px) 52vw, 280px" width="520" height="1125" alt="ken.didit on a phone" loading="lazy" decoding="async"></span><span class="sr">ken.didit. Open the case study.</span></a><div class="film-r" aria-hidden="true"><b>3A</b><span>Braids, locs and quick weaves</span><span class="film-up"><i></i>Updated Dec 7, 2026</span><span class="film-go">Tap the phone to open</span></div></li>
             <li class="film-item" style="--b:#e8d4b8"><p class="film-l" aria-hidden="true"><span>Mar</span> <span>Latrice</span></p><a class="film-phone" href="/work/marlatrice" data-cursor="open" data-snd="shutter"><span class="phone"><img src="/img/sites/mariah-mobile.webp" srcset="/img/sites/mariah-mobile-260.webp 260w, /img/sites/mariah-mobile.webp 520w" sizes="(max-width: 860px) 52vw, 280px" width="520" height="1125" alt="Mar Latrice Styles on a phone" loading="lazy" decoding="async"></span><span class="sr">Mar Latrice Styles. Open the case study.</span></a><div class="film-r" aria-hidden="true"><b>4A</b><span>Healthy-hair salon, West Allis</span><span class="film-up"><i></i>Updated Dec 7, 2026</span><span class="film-go">Tap the phone to open</span></div></li>
             <li class="film-item" style="--b:#ffa47d"><p class="film-l" aria-hidden="true"><span>Hidden</span> <span>Gems</span></p><a class="film-phone" href="/work/hiddengems" data-cursor="open" data-snd="shutter"><span class="phone"><img src="/img/sites/hiddengems-mobile.webp" srcset="/img/sites/hiddengems-mobile-260.webp 260w, /img/sites/hiddengems-mobile.webp 520w" sizes="(max-width: 860px) 52vw, 280px" width="520" height="1125" alt="Hidden Gems on a phone" loading="lazy" decoding="async"></span><span class="sr">Hidden Gems, my own app. Open the case study.</span></a><div class="film-r" aria-hidden="true"><b>5A</b><span>My own city guide app</span><span class="film-up"><i></i>Updated Dec 7, 2026</span><span class="film-go">Tap the phone to open</span></div></li>
@@ -182,7 +185,7 @@
               <li><a href="/work/hiddengems"><b>5A</b> Hidden Gems<span>Online, the whole city</span></a></li>
             </ul>
           </div>
-          <svg class="atlas-map" viewBox="0 0 800 640" role="img" aria-labelledby="atlas-t">
+          <svg class="atlas-map" viewBox="0 0 800 640" role="group" aria-labelledby="atlas-t">
             <title id="atlas-t">Stylized map of Milwaukee with pins at Dawg City downtown, Essence on the northwest side and Mar Latrice in West Allis</title>
             <defs>
               <pattern id="grid" width="36" height="33" patternUnits="userSpaceOnUse"><path d="M36 0H0V33" fill="none" stroke="rgba(236,235,243,.07)" stroke-width="1"/></pattern>
@@ -267,7 +270,7 @@
                   <p>Requests from her site land in the panel. One tap confirms a booking, the next adds it to her Apple Calendar. She opens and closes days, edits prices and photos, and rewrites her policies. Only her account can change anything.</p>
                 </div>
                 <div>
-                  <ul class="shots">
+                  <ul class="shots" tabindex="0" aria-label="Screens. Scroll sideways to see more.">
                     <li><img src="/img/owner/panel-requests-300.webp" srcset="/img/owner/panel-requests-300.webp 300w, /img/owner/panel-requests-600.webp 600w" sizes="(max-width: 900px) 38vw, 130px" width="300" height="649" loading="lazy" decoding="async" alt="Panel Requests tab: a confirmed example booking with an Add to Apple Calendar button"><span>Requests</span></li>
                     <li><img src="/img/owner/panel-hours-300.webp" srcset="/img/owner/panel-hours-300.webp 300w, /img/owner/panel-hours-600.webp 600w" sizes="(max-width: 900px) 38vw, 130px" width="300" height="649" loading="lazy" decoding="async" alt="Panel Hours tab: a month calendar with open days marked"><span>Hours</span></li>
                     <li><img src="/img/owner/panel-prices-300.webp" srcset="/img/owner/panel-prices-300.webp 300w, /img/owner/panel-prices-600.webp 600w" sizes="(max-width: 900px) 38vw, 130px" width="300" height="649" loading="lazy" decoding="async" alt="Panel Prices tab: style options with prices and times"><span>Prices</span></li>
@@ -287,7 +290,7 @@
                   <p>Today shows who is expected, who is on shift and what needs an answer. The calendar covers the month and opens any day by room. Website forms arrive in the Requests inbox on their own, and one tap adds a family to the roster.</p>
                 </div>
                 <div>
-                  <ul class="shots wide">
+                  <ul class="shots wide" tabindex="0" aria-label="Screens. Scroll sideways to see more.">
                     <li><img src="/img/owner/console-today-800.webp" srcset="/img/owner/console-today-800.webp 800w, /img/owner/console-today-1600.webp 1600w" sizes="(max-width: 900px) 78vw, 240px" width="800" height="500" loading="lazy" decoding="async" alt="Console Today screen with children and staff counts and requests to answer"><span>Today</span></li>
                     <li><img src="/img/owner/console-month-800.webp" srcset="/img/owner/console-month-800.webp 800w, /img/owner/console-month-1600.webp 1600w" sizes="(max-width: 900px) 78vw, 240px" width="800" height="500" loading="lazy" decoding="async" alt="Console month calendar with children expected by room and staff on shift"><span>Month</span></li>
                     <li><img src="/img/owner/console-requests-800.webp" srcset="/img/owner/console-requests-800.webp 800w, /img/owner/console-requests-1600.webp 1600w" sizes="(max-width: 900px) 78vw, 240px" width="800" height="500" loading="lazy" decoding="async" alt="Console Requests inbox with Call, Text and Add to roster buttons"><span>Requests</span></li>
@@ -406,7 +409,7 @@
       <div class="story" data-story>
         <div class="story-pin">
           <p class="story-head" aria-hidden="true"><span>Contact sheet</span><span>TD 2026 &middot; About</span></p>
-          <ol class="story-track" aria-label="My story in six frames">
+          <ol class="story-track" tabindex="0" aria-label="My story in six frames">
           <li class="st-frame"><div class="st-pic"><span class="st-word" aria-hidden="true">43.04&deg; N<br>87.91&deg; W</span></div><p class="st-cap"><b>01A</b> <span class="st-t">Milwaukee</span> <span class="st-d">Born and raised. Golda Meir High School, Milwaukee Public Schools, class of 2026.</span></p></li>
           <li class="st-frame"><div class="st-pic"><span class="st-word" aria-hidden="true">&lt;/&gt;</span></div><p class="st-cap"><b>02A</b> <span class="st-t">Senior year</span> <span class="st-d">Built a portfolio site before anyone told me to. Taught myself HTML, CSS and JavaScript.</span></p></li>
           <li class="st-frame"><div class="st-pic"><img src="/img/prints/essence-storefront-420.webp" srcset="/img/prints/essence-storefront-420.webp 420w, /img/prints/essence-storefront-900.webp 900w" sizes="(max-width: 860px) 78vw, 36vw" width="900" height="575" alt="" loading="lazy" decoding="async"></div><p class="st-cap"><b>03A</b> <span class="st-t">Clients</span> <span class="st-d">Four Milwaukee businesses, live and kept current: a childcare center, a market hall food stand and two hair salons.</span></p></li>
@@ -421,6 +424,11 @@
           <p>I taught myself HTML, CSS and JavaScript. Now I study Digital Media and Computer Science at Marquette, build and maintain websites for businesses across the city, make 3D art in Blender and Roblox Studio, and I am making the website for Lucent, a hand-painted streetwear brand.</p>
           <p>I'm looking for an internship where I can ship real work with a team: web, software or 3D.</p>
         </div>
+        <div class="about-side">
+        <figure class="dotme" data-dotme="/img/me/ty-dots.bin">
+          <img src="/img/me/ty-512.webp" width="512" height="512" alt="Tyrone Dunn in a white shirt, black vest and tie, sitting on a wooden stool" loading="lazy" decoding="async">
+          <figcaption>Me, in dots. Move your cursor through them.</figcaption>
+        </figure>
         <dl class="facts">
           <div><dt>Studying</dt><dd>Digital Media major, Computer Science minor. Marquette University, class of 2030</dd></div>
           <div><dt>Certified</dt><dd>Microsoft IT Help Desk Pro</dd></div>
@@ -429,6 +437,7 @@
           <div><dt>Also building</dt><dd>The website for Lucent, a streetwear brand</dd></div>
           <div><dt>Status</dt><dd>Open to internships and projects</dd></div>
         </dl>
+        </div>
       </div>
       <div class="now">
         <p class="tag"><b>On the bench now</b></p>
@@ -503,7 +512,8 @@
       <div class="foot">
         <span>© 2026 Tyrone Dunn · Milwaukee, WI</span>
         <span>Designed and coded by hand. Scroll scenes with GSAP, smooth scroll with Lenis.</span>
-        <button type="button" class="toggle sp" aria-pressed="false">Turn motion off</button>
+        <span class="foot-legal"><a href="/gallery">Gallery</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a></span>
+      <button type="button" class="toggle sp" aria-pressed="false">Turn motion off</button>
         <a href="#top">Back to top</a>
       </div>
     </div>
@@ -545,5 +555,7 @@
       new IntersectionObserver((e, o) => { if (e[0].isIntersecting) { o.disconnect(); go(); } }, { rootMargin: '1400px 0px' }).observe(el);
     }
   </script>
+  <dialog class="menu" id="site-menu" aria-label="Menu"><i class="menu-door top" aria-hidden="true"></i><i class="menu-door bot" aria-hidden="true"></i><div class="menu-in"><div class="menu-top"><a class="mark" href="/" aria-label="Tyrone Dunn, home"><i aria-hidden="true"></i><span>Tyrone Dunn</span></a><button type="button" class="menu-x" aria-label="Close menu"><i aria-hidden="true"></i><i aria-hidden="true"></i></button></div><nav aria-label="Menu"><ul class="menu-list"><li><a href="/#work" style="--i:0"><b>Work</b><small>Five live sites</small></a></li><li><a href="/gallery" style="--i:1"><b>Gallery</b><small>3D and screens</small></a></li><li><a href="/websites" style="--i:2"><b>$80 sites</b><small>For your business</small></a></li><li><a href="/#about" style="--i:3"><b>About</b><small>Milwaukee</small></a></li><li><a href="/resume" style="--i:4"><b>Resume</b><small>One page</small></a></li><li><a href="/#reach" style="--i:5"><b>Contact</b><small>Send a note</small></a></li></ul></nav><div class="menu-foot"><a href="mailto:tyrone.dunn8855@gmail.com">Email me</a><a href="https://instagram.com/hermesblankets" target="_blank" rel="noopener">Instagram</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a></div></div></dialog>
+  <script src="/v7.js" defer></script>
 </body>
 </html>

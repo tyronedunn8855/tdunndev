@@ -48,7 +48,8 @@
   var U = {};
   ['yaw', 'disp', 'H', 'aspect', 'size', 'alpha', 'off', 'col', 'm'].forEach(function (k) { U[k] = gl.getUniformLocation(prog, k); });
 
-  var count = 0, ready = false, raf = 0, t0 = performance.now(), dpr = 1, wide = true;
+  var count = 0, ready = false, raf = 0, t0 = performance.now(), dpr = 1, wide = true, tIn = 0;
+  // v7: the figure is the hero's signature. It gathers out of loose dust once, then stays at half strength until the work rises
   var RED = [0.56, 0.52, 1], AMBER = [1, 0.7, 0.36], CREAM = [0.94, 0.92, 0.88]; // v6: iris, honey, bone (names kept from v5)
   var INK1 = [0.3, 0.25, 0.8], INK2 = [0.58, 0.31, 0.02], INK3 = [0.16, 0.16, 0.26]; // lights on: ink dust on paper
   // glowing dust adds light (dark rooms); with the lights on it is ink, drawn with normal alpha blending
@@ -117,18 +118,20 @@
     mx += (tx - mx) * 0.18; my += (ty - my) * 0.18; ms += (mt - ms) * (mt ? 0.12 : 0.05);
     gl.uniform3f(U.m, mx, my, still() ? 0 : ms);
     var s = state();
-    var alpha = s.a * (wide ? 0.62 : 0.22) * (root.classList.contains('lights') ? 0.75 : 1);
+    var intro = tIn && !still() ? 1 - Math.pow(1 - clamp((performance.now() - tIn) / 2600), 3) : 1;
+    var alpha = Math.max(s.a, 0.5) * intro * (wide ? 0.62 : 0.22) * (root.classList.contains('lights') ? 0.75 : 1);
     gl.clear(gl.COLOR_BUFFER_BIT);
-    if (alpha < 0.002 || s.disp >= 0.999) return false;
+    if ((alpha < 0.002 && intro >= 1) || s.disp >= 0.999) return false;
     var t = ((now || performance.now()) - t0) / 1000;
     var yaw = (still() ? 0 : t * 0.22) + scrollY * 0.0012 - 0.5;
     gl.uniform1f(U.yaw, yaw);
-    gl.uniform1f(U.disp, s.disp);
+    gl.uniform1f(U.disp, Math.max(s.disp, (1 - intro) * 0.85));
     gl.uniform1f(U.H, wide ? 0.4 : 0.34);
     gl.uniform1f(U.aspect, cv.width / cv.height);
     gl.uniform1f(U.size, (wide ? 2.6 : 2.2) * dpr);
     gl.uniform1f(U.alpha, alpha);
-    gl.uniform2f(U.off, wide ? 0.5 : 0.0, wide ? -0.02 : 0.05);
+    // v7: in the hero the figure stands in the open dark left of the prints, then walks right as the work rises
+    gl.uniform2f(U.off, wide ? -0.42 + 0.92 * s.a : 0.0, wide ? -0.02 : 0.05);
     gl.uniform3fv(U.col, s.col);
     gl.drawArrays(gl.POINTS, 0, count);
     return true;
@@ -145,7 +148,7 @@
 
   function start() {
     fetch('/models/figure-points.bin').then(function (r) { if (!r.ok) throw 0; return r.arrayBuffer(); }).then(function (buf) {
-      parse(buf); size();
+      parse(buf); tIn = performance.now(); size();
       cv.classList.add('on');
       addEventListener('scroll', kick, { passive: true });
       addEventListener('resize', size);

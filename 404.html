@@ -5,10 +5,12 @@
   <script>try{if(localStorage.getItem('td-lights')==='on')document.documentElement.classList.add('lights')}catch(e){}</script>
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Page not found · Tyrone Dunn</title>
+  <meta name="description" content="This page does not exist. Go back to Tyrone Dunn's portfolio or the $80 websites page.">
   <meta name="robots" content="noindex">
   <meta name="theme-color" content="#0a0b14">
   <link rel="icon" href="/favicon.ico" sizes="32x32">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="/site.webmanifest">
   <style>html{background:#0a0b14;color:#ecebf3}</style>
   <link rel="stylesheet" href="/app.css">
 </head>
@@ -24,6 +26,7 @@
         <button type="button" class="btn lights" aria-pressed="false" aria-label="Lights on"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.6 10.8c.6.5 1 1.2 1 2V16h5.2v-.2c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
         <a class="btn" href="/resume"><svg aria-hidden="true"><use href="#i-doc"/></svg>Resume</a>
         <a class="btn btn-lit" href="mailto:tyrone.dunn8855@gmail.com"><svg aria-hidden="true"><use href="#i-mail"/></svg>Email</a>
+        <button type="button" class="btn menu-btn" aria-label="Menu" aria-haspopup="dialog" aria-expanded="false" aria-controls="site-menu"><i aria-hidden="true"></i><i aria-hidden="true"></i></button>
       </div>
     </div>
   </header>
@@ -33,5 +36,7 @@
     <p class="lede">This print never developed. The page moved or never existed.</p>
     <div class="reach-row" style="margin-top:28px"><a class="btn btn-lit btn-lg" href="/">Back to the darkroom</a><a class="btn btn-lg" href="/#control">Play Lumen</a><a class="btn btn-lg" href="/websites">$80 websites</a></div>
   </main>
+  <dialog class="menu" id="site-menu" aria-label="Menu"><i class="menu-door top" aria-hidden="true"></i><i class="menu-door bot" aria-hidden="true"></i><div class="menu-in"><div class="menu-top"><a class="mark" href="/" aria-label="Tyrone Dunn, home"><i aria-hidden="true"></i><span>Tyrone Dunn</span></a><button type="button" class="menu-x" aria-label="Close menu"><i aria-hidden="true"></i><i aria-hidden="true"></i></button></div><nav aria-label="Menu"><ul class="menu-list"><li><a href="/#work" style="--i:0"><b>Work</b><small>Five live sites</small></a></li><li><a href="/gallery" style="--i:1"><b>Gallery</b><small>3D and screens</small></a></li><li><a href="/websites" style="--i:2"><b>$80 sites</b><small>For your business</small></a></li><li><a href="/#about" style="--i:3"><b>About</b><small>Milwaukee</small></a></li><li><a href="/resume" style="--i:4"><b>Resume</b><small>One page</small></a></li><li><a href="/#reach" style="--i:5"><b>Contact</b><small>Send a note</small></a></li></ul></nav><div class="menu-foot"><a href="mailto:tyrone.dunn8855@gmail.com">Email me</a><a href="https://instagram.com/hermesblankets" target="_blank" rel="noopener">Instagram</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a></div></div></dialog>
+  <script src="/v7.js" defer></script>
 </body>
 </html>

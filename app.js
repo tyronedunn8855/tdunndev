@@ -176,8 +176,12 @@
   var tiles = [].slice.call(document.querySelectorAll('.tile button[data-full]'));
   if (dlg && tiles.length && dlg.showModal) {
     var img = dlg.querySelector('img'), t = dlg.querySelector('#lb-t'), d = dlg.querySelector('.lb-cap span'), cur = 0, opener = null;
+    var cur0 = 0;
     var show = function (i) {
+      cur0 = cur;
       cur = (i + tiles.length) % tiles.length;
+      // v7: skip pieces the gallery filter has hidden
+      for (var k = 0; k < tiles.length && tiles[cur].closest('[hidden]'); k++) cur = (cur + (i < cur0 ? -1 : 1) + tiles.length) % tiles.length;
       var b = tiles[cur];
       img.src = b.getAttribute('data-full');
       img.alt = b.querySelector('img').alt;
@@ -270,25 +274,24 @@
       e.preventDefault();
       var bad = check();
       if (bad) { bad.focus(); return; }
-      var trap = form.querySelector('#f-web');
-      if (trap && trap.value) { form.hidden = true; sent.hidden = false; return; }
+      // v7: hidden field + human-speed check + one-minute cooldown (window.__tdGuard, v7.js)
+      var G = window.__tdGuard, trap = form.querySelector('#f-web');
+      var g = G ? G.check(form) : (trap && trap.value ? 'bot' : '');
+      if (g === 'bot') { form.hidden = true; sent.hidden = false; return; }
+      if (g === 'wait') { status.textContent = 'You just sent one. Give it a minute, or email me directly at tyrone.dunn8855@gmail.com.'; return; }
       btn.disabled = true; btn.textContent = 'Sending…'; status.textContent = '';
-      fetch('https://api.emailjs.com/api/v1.0/email/send', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          service_id: 'service_z0m1yz6',
-          template_id: 'template_3fyg1qk',
-          user_id: 'sSaoxVAQolglDLhEg',
-          template_params: {
+      var P = {
             from_name: f.name[0].value.trim(),
             from_email: f.email[0].value.trim(),
             subject: sel ? sel.value : 'General question',
             message: f.msg[0].value.trim()
-          }
-        })
-      }).then(function (r) {
-        if (!r.ok) throw new Error(r.status);
+          };
+      // v7.1: through /api/send when v7.js is there (server checks, falls back to the browser send)
+      (G ? G.send(P, form, 'contact') : fetch('https://api.emailjs.com/api/v1.0/email/send', {
+        method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ service_id: 'service_z0m1yz6', template_id: 'template_3fyg1qk', user_id: 'sSaoxVAQolglDLhEg', template_params: P })
+      }).then(function (r) { if (!r.ok) throw new Error(r.status); })).then(function () {
+        if (G) G.sent();
         form.reset(); form.hidden = true; sent.hidden = false; sent.focus();
       }).catch(function () {
         status.textContent = 'That did not send. Please email me directly at tyrone.dunn8855@gmail.com.';

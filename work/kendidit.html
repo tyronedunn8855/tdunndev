@@ -20,6 +20,7 @@
   <meta name="twitter:image" content="https://tdunndev.vercel.app/img/og/kendidit.jpg">
   <link rel="icon" href="/favicon.ico" sizes="32x32">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="/site.webmanifest">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preload" href="/fonts/bigshoulders-latin.woff2" as="font" type="font/woff2" crossorigin>
   <style>html{background:#0a0b14;color:#ecebf3}</style>
@@ -52,6 +53,7 @@
         <button type="button" class="btn sound" aria-pressed="false" aria-label="Sound"><svg class="s-off" aria-hidden="true"><use href="#i-snd-off"/></svg><svg class="s-on" aria-hidden="true"><use href="#i-snd-on"/></svg></button>
         <a class="btn" href="/resume"><svg aria-hidden="true"><use href="#i-doc"/></svg>Resume</a>
         <a class="btn btn-lit" href="mailto:tyrone.dunn8855@gmail.com"><svg aria-hidden="true"><use href="#i-mail"/></svg>Email</a>
+        <button type="button" class="btn menu-btn" aria-label="Menu" aria-haspopup="dialog" aria-expanded="false" aria-controls="site-menu"><i aria-hidden="true"></i><i aria-hidden="true"></i></button>
       </div>
     </div>
   </header>
@@ -98,7 +100,7 @@
     <section class="sec wrap control" aria-labelledby="tools-title" style="padding-top:clamp(80px,10vw,140px)">
       <p class="sec-num">Control room</p>
       <h2 class="h-sec" id="tools-title" style="font-size:clamp(44px,6vw,96px)">Her panel, on her phone</h2>
-      <div class="monitor" style="margin-top:clamp(28px,4vw,48px)"><div class="screen-crt"><div class="hud"><span class="rec">Live</span><span>Owner access only</span></div><div class="ch"><ul class="shots"><li><img src="/img/owner/panel-requests-300.webp" srcset="/img/owner/panel-requests-300.webp 300w, /img/owner/panel-requests-600.webp 600w" sizes="(max-width: 900px) 38vw, 160px" width="300" height="649" loading="lazy" decoding="async" alt="Panel Requests tab: a confirmed example booking with an Add to Apple Calendar button"><span>Requests</span></li><li><img src="/img/owner/panel-hours-300.webp" srcset="/img/owner/panel-hours-300.webp 300w, /img/owner/panel-hours-600.webp 600w" sizes="(max-width: 900px) 38vw, 160px" width="300" height="649" loading="lazy" decoding="async" alt="Panel Hours tab: a month calendar with open days marked"><span>Hours</span></li><li><img src="/img/owner/panel-prices-300.webp" srcset="/img/owner/panel-prices-300.webp 300w, /img/owner/panel-prices-600.webp 600w" sizes="(max-width: 900px) 38vw, 160px" width="300" height="649" loading="lazy" decoding="async" alt="Panel Prices tab: style options with prices and times"><span>Prices</span></li><li><img src="/img/owner/panel-photos-300.webp" srcset="/img/owner/panel-photos-300.webp 300w, /img/owner/panel-photos-600.webp 600w" sizes="(max-width: 900px) 38vw, 160px" width="300" height="649" loading="lazy" decoding="async" alt="Panel Photos tab: an Add photos button above her gallery"><span>Photos</span></li><li><img src="/img/owner/panel-info-300.webp" srcset="/img/owner/panel-info-300.webp 300w, /img/owner/panel-info-600.webp 600w" sizes="(max-width: 900px) 38vw, 160px" width="300" height="649" loading="lazy" decoding="async" alt="Panel Info tab: editable policy cards"><span>Info</span></li></ul><p class="note">Her real panel, shown with example data.</p></div></div></div>
+      <div class="monitor" style="margin-top:clamp(28px,4vw,48px)"><div class="screen-crt"><div class="hud"><span class="rec">Live</span><span>Owner access only</span></div><div class="ch"><ul class="shots" tabindex="0" aria-label="Screens. Scroll sideways to see more."><li><img src="/img/owner/panel-requests-300.webp" srcset="/img/owner/panel-requests-300.webp 300w, /img/owner/panel-requests-600.webp 600w" sizes="(max-width: 900px) 38vw, 160px" width="300" height="649" loading="lazy" decoding="async" alt="Panel Requests tab: a confirmed example booking with an Add to Apple Calendar button"><span>Requests</span></li><li><img src="/img/owner/panel-hours-300.webp" srcset="/img/owner/panel-hours-300.webp 300w, /img/owner/panel-hours-600.webp 600w" sizes="(max-width: 900px) 38vw, 160px" width="300" height="649" loading="lazy" decoding="async" alt="Panel Hours tab: a month calendar with open days marked"><span>Hours</span></li><li><img src="/img/owner/panel-prices-300.webp" srcset="/img/owner/panel-prices-300.webp 300w, /img/owner/panel-prices-600.webp 600w" sizes="(max-width: 900px) 38vw, 160px" width="300" height="649" loading="lazy" decoding="async" alt="Panel Prices tab: style options with prices and times"><span>Prices</span></li><li><img src="/img/owner/panel-photos-300.webp" srcset="/img/owner/panel-photos-300.webp 300w, /img/owner/panel-photos-600.webp 600w" sizes="(max-width: 900px) 38vw, 160px" width="300" height="649" loading="lazy" decoding="async" alt="Panel Photos tab: an Add photos button above her gallery"><span>Photos</span></li><li><img src="/img/owner/panel-info-300.webp" srcset="/img/owner/panel-info-300.webp 300w, /img/owner/panel-info-600.webp 600w" sizes="(max-width: 900px) 38vw, 160px" width="300" height="649" loading="lazy" decoding="async" alt="Panel Info tab: editable policy cards"><span>Info</span></li></ul><p class="note">Her real panel, shown with example data.</p></div></div></div>
     </section>
     <div class="wrap">
       <a class="next" href="/work/marlatrice" data-snd="shutter" data-cursor="open">
@@ -113,10 +115,13 @@
       <span>© 2026 Tyrone Dunn · Milwaukee, WI</span>
       <a href="/">Portfolio</a>
       <a href="/websites">$80 websites</a>
+      <span class="foot-legal"><a href="/gallery">Gallery</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a></span>
       <button type="button" class="toggle sp" aria-pressed="false">Turn motion off</button>
     </div>
   </footer>
   <div class="cur" aria-hidden="true"></div>
   <script src="/app.js" defer></script>
+  <dialog class="menu" id="site-menu" aria-label="Menu"><i class="menu-door top" aria-hidden="true"></i><i class="menu-door bot" aria-hidden="true"></i><div class="menu-in"><div class="menu-top"><a class="mark" href="/" aria-label="Tyrone Dunn, home"><i aria-hidden="true"></i><span>Tyrone Dunn</span></a><button type="button" class="menu-x" aria-label="Close menu"><i aria-hidden="true"></i><i aria-hidden="true"></i></button></div><nav aria-label="Menu"><ul class="menu-list"><li><a href="/#work" style="--i:0"><b>Work</b><small>Five live sites</small></a></li><li><a href="/gallery" style="--i:1"><b>Gallery</b><small>3D and screens</small></a></li><li><a href="/websites" style="--i:2"><b>$80 sites</b><small>For your business</small></a></li><li><a href="/#about" style="--i:3"><b>About</b><small>Milwaukee</small></a></li><li><a href="/resume" style="--i:4"><b>Resume</b><small>One page</small></a></li><li><a href="/#reach" style="--i:5"><b>Contact</b><small>Send a note</small></a></li></ul></nav><div class="menu-foot"><a href="mailto:tyrone.dunn8855@gmail.com">Email me</a><a href="https://instagram.com/hermesblankets" target="_blank" rel="noopener">Instagram</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a></div></div></dialog>
+  <script src="/v7.js" defer></script>
 </body>
 </html>
