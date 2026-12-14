@@ -53,14 +53,18 @@ export default {
       }).then(r => r.json()).catch(() => ({ success: false }));
       if (!v.success) return json(403, { ok: false, error: 'Please complete the check and send again.' });
     }
+    // Pasted keys often carry spaces, a newline or quotes; strip them.
+    const rawKey = env.EMAILJS_PRIVATE_KEY, key = rawKey.trim().replace(/^['"]|['"]$/g, '');
     const r = await fetch('https://api.emailjs.com/api/v1.0/email/send', {
       method: 'POST', headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ ...EMAILJS, accessToken: env.EMAILJS_PRIVATE_KEY,
+      body: JSON.stringify({ ...EMAILJS, accessToken: key,
         template_params: { from_name: f.from_name, from_email: f.from_email, subject: f.subject, message: f.message } })
     }).catch(() => null);
     if (!r || !r.ok) {
       // EmailJS's own reason (never contains the key), so a failed send can be diagnosed from the response or Vercel logs.
-      const why = r ? `emailjs ${r.status}: ${(await r.text().catch(() => '')).slice(0, 160)}` : 'emailjs unreachable';
+      let why = r ? `emailjs ${r.status}: ${(await r.text().catch(() => '')).slice(0, 160)}` : 'emailjs unreachable';
+      // Hints about the saved key without revealing it.
+      if (r && r.status === 403) why += ` [key: ${key === EMAILJS.user_id ? 'is the PUBLIC key' : 'not the public key'}${key !== rawKey ? ', had spaces/quotes' : ''}]`;
       console.error('[send]', why);
       return json(502, { ok: false, error: 'That did not send.', why });
     }
