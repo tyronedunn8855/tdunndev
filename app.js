@@ -289,7 +289,7 @@
       // v7.1: through /api/send when v7.js is there (server checks, falls back to the browser send)
       (G ? G.send(P, form, 'contact') : fetch('https://api.emailjs.com/api/v1.0/email/send', {
         method: 'POST', headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ service_id: 'service_z0m1yz6', template_id: 'template_3fyg1qk', user_id: 'sSaoxVAQolglDLhEg', template_params: P })
+        body: JSON.stringify({ service_id: 'service_z0m1yz6', template_id: 'template_3fyg1qk', user_id: '02UG_pURKrhzKlAfP', template_params: P })
       }).then(function (r) { if (!r.ok) throw new Error(r.status); })).then(function () {
         if (G) G.sent();
         form.reset(); form.hidden = true; sent.hidden = false; sent.focus();

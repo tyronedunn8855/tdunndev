@@ -28,7 +28,7 @@
       return fetch('https://api.emailjs.com/api/v1.0/email/send', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ service_id: 'service_z0m1yz6', template_id: 'template_3fyg1qk', user_id: 'sSaoxVAQolglDLhEg', template_params: params })
+        body: JSON.stringify({ service_id: 'service_z0m1yz6', template_id: 'template_3fyg1qk', user_id: '02UG_pURKrhzKlAfP', template_params: params })
       }).then(function (r) { if (!r.ok) throw new Error(r.status); });
     },
     send: function (params, form, kind) {
@@ -43,7 +43,9 @@
             var e = new Error(j.error || r.status); e.user = j.error; throw e;
           });
         }, function () { return guard.direct(params); })
-        .then(function (v) { if (window.turnstile && form && form.__ts != null) try { window.turnstile.reset(form.__ts); } catch (x) {} return v; });
+        // A Turnstile token works once: get a fresh one after every attempt, sent or not.
+        .then(function (v) { reset(); return v; }, function (e) { reset(); throw e; });
+      function reset() { if (window.turnstile && form && form.__ts != null) try { window.turnstile.reset(form.__ts); } catch (x) {} }
     }
   };
 

@@ -4,7 +4,7 @@
      EMAILJS_PRIVATE_KEY  required to turn this on; without it the page falls back to sending from the browser
      TURNSTILE_SECRET     optional; when set, every send must carry a valid Turnstile token
      ALLOWED_ORIGINS      optional, comma separated; default https://tdunndev.vercel.app */
-const EMAILJS = { service_id: 'service_z0m1yz6', template_id: 'template_3fyg1qk', user_id: 'sSaoxVAQolglDLhEg' };
+const EMAILJS = { service_id: 'service_z0m1yz6', template_id: 'template_3fyg1qk', user_id: '02UG_pURKrhzKlAfP' };
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 const json = (status, body) => Response.json(body, { status, headers: { 'Cache-Control': 'no-store' } });
 const str = (v, max) => (typeof v === 'string' ? v.trim() : '').slice(0, max + 1);
