@@ -1,0 +1,60 @@
+/* Tyrone Dunn v8 (Dec 14): the clean theme. Loaded after app.css on every page.
+   Ink and cream; honey only for small accents. Gloock for display, Instrument Sans for everything else.
+   The darkroom extras (safelight glow, grain, lights and sound toggles, film roll, clock, DUNN mark, loader) are retired. */
+@font-face { font-family: "Instrument Sans"; src: url("/fonts/instrument-sans-latin.woff2") format("woff2"); font-weight: 400 700; font-display: swap; }
+
+html.v8, html.v8.lights {
+  --room: #0f0e0c; --room-2: #171512; --room-3: #201d19;
+  --text: #efe7d6; --muted: #a39a89;
+  --line: rgba(239,231,214, 0.14); --line-2: rgba(239,231,214, 0.28);
+  --safe: #efe7d6; --safe-ink: #0f0e0c; --glow: 0;
+  --amber: #f2c66d; --amber-dim: rgba(242,198,109, 0.78);
+  --wall: #efe7d6; --wall-ink: #0f0e0c; --wall-muted: #5e5747;
+  --display: "Gloock", Georgia, "Times New Roman", serif;
+  --serif: "Gloock", Georgia, "Times New Roman", serif;
+  --body: "Instrument Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "Instrument Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --honey: #f2c66d;
+  color-scheme: dark;
+}
+html.v8 body { font-family: var(--body); font-variant-numeric: normal; }
+html.v8 body::after { content: none; }
+
+/* retired */
+html.v8 .btn.lights, html.v8 .btn.sound, html.v8 .roll, html.v8 .building, html.v8 .foot-mark,
+html.v8 .curtain, html.v8 .cur, html.v8 .dev-btn, html.v8 .scroll-cue { display: none !important; }
+
+/* display type: Gloock reads as it is, no shouting capitals */
+html.v8 .mark, html.v8 .h-sec, html.v8 .form h3, html.v8 .mail-big, html.v8 .menu-list b,
+html.v8 h1, html.v8 h2, html.v8 h3 { text-transform: none; letter-spacing: -0.015em; }
+html.v8 .mark { font: 400 21px/1 var(--display); }
+html.v8 .mark i { display: none; }
+
+/* labels and buttons: plain sans, small caps-like tracking, soft pill buttons */
+html.v8 .nav a, html.v8 .btn, html.v8 .field label, html.v8 .links a span { font-stretch: normal; letter-spacing: 0.04em; }
+html.v8 .nav a { font-size: 13px; text-transform: none; letter-spacing: 0; }
+html.v8 .pill { background: rgba(15,14,12, 0.86); border-color: var(--line); border-radius: 99px; -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); }
+html.v8 .btn { border-radius: 99px; text-transform: none; font-size: 14px; letter-spacing: 0; font-weight: 600; }
+html.v8 .btn-lit { background: var(--text); border-color: var(--text); color: var(--room); }
+html.v8 .btn-lit:hover { background: var(--honey); border-color: var(--honey); color: var(--room); }
+
+/* forms */
+html.v8 .form { border-radius: 16px; }
+html.v8 .field input, html.v8 .field select, html.v8 .field textarea { border-radius: 10px; }
+html.v8 .field input:focus-visible, html.v8 .field select:focus-visible, html.v8 .field textarea:focus-visible { outline-color: var(--honey); }
+html.v8 [aria-invalid="true"] { border-color: var(--honey) !important; }
+html.v8 .err, html.v8 .status { color: var(--honey); }
+html.v8 .sent { border-color: var(--line-2); border-radius: 16px; }
+
+/* focus is always visible */
+html.v8 :focus-visible { outline: 2px solid var(--honey); outline-offset: 3px; }
+
+/* big headings: Gloock at its real weight, room between lines; the gradient words become a quiet italic */
+html.v8 .h-sec, html.v8 .case-title, html.v8 .price-hero { font-weight: 400; line-height: 0.95; letter-spacing: -0.025em; }
+html.v8 .h-sec { font-size: clamp(48px, 7vw, 112px); }
+html.v8 .case-title { font-size: clamp(56px, 9vw, 150px); }
+html.v8 .price-hero { font-size: clamp(56px, 8.5vw, 140px); }
+html.v8 .h-sec em, html.v8 .price-hero em { font-style: italic; color: var(--honey); background: none; -webkit-background-clip: border-box; background-clip: border-box; -webkit-text-fill-color: currentColor; }
+html.v8 .h-sec, html.v8 .h-sec .ln, html.v8 .price-hero { background: none; color: var(--text); -webkit-text-fill-color: currentColor; }
+html.v8 .control .h-sec em { background: none; }
+html.v8 main > section.hero.wrap:first-child { padding-top: calc(var(--bar) + clamp(40px, 8vh, 90px)); }

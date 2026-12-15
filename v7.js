@@ -57,7 +57,7 @@
     window.__tsReady = function () {
       document.querySelectorAll('[data-form-wrap] form, [data-req] form').forEach(function (form) {
         var slot = document.createElement('div'); slot.className = 'ts-slot';
-        var at = form.querySelector('.status'); form.insertBefore(slot, at);
+        var at = form.querySelector('.status'); if (at) at.parentNode.insertBefore(slot, at); else form.appendChild(slot);
         form.__ts = window.turnstile.render(slot, { sitekey: TURNSTILE_SITEKEY, theme: 'auto', size: 'flexible' });
       });
     };
@@ -267,6 +267,8 @@
     });
   }
 
+  /* v8 (Dec 14): the clean rebuild retires the smear, the film roll, hold-to-develop, the hover lens and the dot portrait. */
+  if (!root.classList.contains('v8')) {
   /* ── Scroll: the cue hides once you start, headings smear with speed, the guide light travels to the contact form ── */
   var heads = [].slice.call(document.querySelectorAll('.h-sec, .price-hero'));
   var seen = [];
@@ -479,6 +481,7 @@
     }, { rootMargin: '0px 0px 200px 0px' });
     io.observe(dm);
   })();
+  } /* end: retired in v8 */
 
   /* ── Visit counts: Vercel Web Analytics (no cookies). Only on the live site, never on localhost. ── */
   if (/\.vercel\.app$/.test(location.hostname)) {
