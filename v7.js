@@ -58,7 +58,7 @@
       document.querySelectorAll('[data-form-wrap] form, [data-req] form').forEach(function (form) {
         var slot = document.createElement('div'); slot.className = 'ts-slot';
         var at = form.querySelector('.status'); if (at) at.parentNode.insertBefore(slot, at); else form.appendChild(slot);
-        form.__ts = window.turnstile.render(slot, { sitekey: TURNSTILE_SITEKEY, theme: 'auto', size: 'flexible' });
+        form.__ts = window.turnstile.render(slot, { sitekey: TURNSTILE_SITEKEY, theme: 'auto', size: form.clientWidth < 340 ? 'compact' : 'flexible' });
       });
     };
     var tss = document.createElement('script'); tss.async = true; tss.defer = true;

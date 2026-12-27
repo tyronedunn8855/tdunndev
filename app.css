@@ -515,7 +515,7 @@ dialog.lb::backdrop { background: rgba(5,5,11, 0.94); }
 .links li:last-child a { border-bottom: 1px solid var(--line); }
 .links a span { color: var(--muted); font: 500 12px/1.8 var(--mono); }
 .links a:hover span { color: var(--safe); }
-.form { display: grid; gap: 18px; padding: clamp(20px, 3vw, 32px); background: var(--room-2); border: 1px solid var(--line); }
+.form { display: grid; grid-template-columns: minmax(0, 1fr); gap: 18px; padding: clamp(20px, 3vw, 32px); background: var(--room-2); border: 1px solid var(--line); }
 .form h3 { margin: 0; font: 800 28px/1 var(--display); text-transform: uppercase; }
 .row2 { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; }
 .field { display: grid; gap: 8px; }
