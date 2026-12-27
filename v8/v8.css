@@ -145,3 +145,12 @@ html.lenis, html.lenis body { height: auto; }
   .about dt { padding-bottom: 0; border-bottom: 0; }
   .home .nav { display: none; }
 }
+
+/* every kind of business: links to /for/<trade> */
+.biz { position: relative; z-index: 2; display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 48px 6vw; padding: clamp(90px, 13vh, 150px) var(--pad) 0; background: var(--ink); }
+.biz h2 { font-size: clamp(42px, 5.4vw, 92px); line-height: 1; letter-spacing: -.02em; text-wrap: balance; }
+.biz p { max-width: 40ch; color: var(--dim); font-size: 18px; line-height: 1.5; }
+.biz ul { margin: 0; padding: 0; list-style: none; }
+.biz li a { display: block; padding: 12px 0; font: 400 clamp(22px, 2vw, 30px)/1.2 "Gloock", Georgia, serif; color: var(--cream); text-decoration: underline transparent; text-underline-offset: 6px; transition: color .15s ease-out, text-decoration-color .15s ease-out; }
+@media (hover: hover) { .biz li a:hover { color: var(--honey); text-decoration-color: currentColor; } }
+@media (max-width: 860px) { .biz { grid-template-columns: minmax(0, 1fr); } }

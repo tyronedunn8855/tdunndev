@@ -148,7 +148,7 @@ body::after {
 .sound[aria-pressed="true"] .s-on { display: block; }
 .sound[aria-pressed="true"] .s-off { display: none; }
 @media (max-width: 1240px) { .building { display: none; } }
-@media (max-width: 920px) { .nav { display: none; } .keep { margin-left: auto; } }
+@media (max-width: 920px) { .nav { display: none; } .keep, .nav + .keep { margin-left: auto; } }
 @media (max-width: 420px) {
   .bar { top: 8px; padding: 0 10px; }
   .pill { padding-left: 12px; height: 54px; }

@@ -1,0 +1,80 @@
+/* /for and /for/<trade>. Loaded after app.css and v8-theme.css; uses their colors and type.
+   Edit tools/for.base.css, not for/for.css, then run: node tools/build-for.mjs */
+.for-hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(260px, 320px); gap: 40px clamp(40px, 8vw, 130px); align-items: center; padding-top: calc(var(--bar) + clamp(32px, 6vh, 72px)); }
+.for .for-h { margin: 0; font: 400 clamp(42px, 6vw, 92px)/1 var(--display); letter-spacing: -.025em; text-wrap: balance; overflow-wrap: break-word; }
+.for .hero-say { margin: 24px 0 0; max-width: 40ch; text-shadow: none; text-wrap: pretty; }
+.for-act { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+.for-fine { margin: 16px 0 0; color: var(--muted); font-size: 15px; }
+.for .h-sec { text-wrap: balance; }
+
+/* the example phone */
+.for-fig { margin: 0; min-width: 0; }
+.for-fig figcaption { margin-top: 16px; color: var(--muted); font-size: 14px; line-height: 1.45; text-align: center; }
+.ph { padding: 9px; border-radius: 44px; background: #2b2722; box-shadow: 0 0 0 1px var(--line-2), 0 40px 80px -40px #000; }
+.ph-in { display: flex; flex-direction: column; gap: 16px; min-height: 560px; padding: 22px 18px 18px; border-radius: 35px; background: var(--b); color: var(--t); }
+.ph p, .ph ul { margin: 0; padding: 0; list-style: none; }
+.ph-top { display: flex; justify-content: space-between; align-items: center; font-size: 13px; }
+.ph .ph-h { font: 500 42px/1 var(--f), Georgia, serif; letter-spacing: -.02em; padding: 26px 0 8px; text-wrap: balance; }
+.ph-days { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; text-align: center; font-size: 14px; }
+.ph-days li, .ph-note { padding: 12px 0; border-radius: 12px; background: color-mix(in oklab, var(--t) 11%, var(--b)); }
+.ph-days .on { background: var(--a); color: var(--on); font-weight: 700; }
+.ph .ph-note { padding: 12px 14px; font-size: 14px; }
+.ph-note b { display: block; }
+.ph-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.ph-grid i { height: 112px; border-radius: 12px; background: color-mix(in oklab, var(--t) 16%, var(--b)); }
+.ph-grid i + i { background: var(--t); }
+.ph-rows { font-size: 15px; }
+.ph-rows li { display: flex; justify-content: space-between; gap: 12px; padding: 11px 0; border-bottom: 1px solid color-mix(in oklab, var(--t) 22%, var(--b)); }
+.ph-rows span + span { font-weight: 700; }
+.ph .ph-act { margin-top: auto; padding: 15px; border-radius: 17px; background: var(--a); color: var(--on); text-align: center; font-weight: 700; font-size: 16px; }
+
+/* the hub picker: radios and :has(), no script */
+.for-hero:has(.for-pick) .ph, .for-go a { display: none; }
+.for-pick { grid-column: 1 / -1; min-width: 0; margin: 0; padding: 0; border: 0; }
+.for-pick legend { padding: 0; margin-bottom: 16px; font: 400 28px/1.1 var(--display); }
+.for-pick > div { display: flex; flex-wrap: wrap; gap: 8px; }
+.for-pick label { position: relative; cursor: pointer; }
+.for-pick input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.for-pick span { display: flex; align-items: center; min-height: 46px; padding: 0 18px; border-radius: 99px; box-shadow: inset 0 0 0 1px var(--line-2); transition: background-color .15s ease-out, color .15s ease-out; }
+.for-pick input:checked + span { background: var(--text); color: var(--room); font-weight: 600; }
+.for-pick input:focus-visible + span { outline: 2px solid var(--honey); outline-offset: 3px; }
+@media (hover: hover) { .for-pick input:not(:checked):hover + span { background: var(--room-3); } }
+.for-go { margin: 20px 0 0; }
+.for-go a { width: fit-content; padding: 10px 0; color: var(--honey); font-weight: 600; text-underline-offset: 5px; }
+html:not(.still) .for-hero:has(.for-pick) .ph { animation: ph-in .35s cubic-bezier(.2, 0, 0, 1); }
+@keyframes ph-in { from { opacity: 0; transform: translateY(12px); } }
+
+/* questions, fit, proof, trades, form */
+.for-qa { margin: 0; }
+.for-qa div { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 10px 48px; align-items: baseline; padding: 26px 0; border-top: 1px solid var(--line); }
+.for-qa dt { font: 400 clamp(26px, 3vw, 42px)/1.12 var(--display); letter-spacing: -.01em; text-wrap: balance; }
+.for-qa dd { margin: 0; max-width: 44ch; color: var(--muted); font-size: 18px; line-height: 1.5; }
+.for-fit { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 36px clamp(40px, 7vw, 110px); margin: 0; padding: 0; list-style: none; font: 400 clamp(24px, 2.5vw, 36px)/1.2 var(--display); text-wrap: balance; }
+.for-fit + .lede { margin-top: 48px; }
+.for-proof { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 56px clamp(32px, 6vw, 90px); margin: 0; padding: 0; list-style: none; }
+.for-proof.n1 { grid-template-columns: minmax(0, 720px); }
+.for-proof a { display: grid; grid-template-columns: minmax(0, 210px) minmax(0, 1fr); gap: 28px; align-items: center; text-decoration: none; }
+.for-pt { display: grid; gap: 12px; }
+.for-pt b { font: 400 30px/1.08 var(--display); }
+.for-pt span { color: var(--muted); line-height: 1.5; }
+.for-pt u { font-weight: 600; text-underline-offset: 5px; }
+.for-list { columns: 3; column-gap: 48px; margin: 0; padding: 0; list-style: none; }
+.for-list li { break-inside: avoid; }
+.for-list a { display: block; padding: 13px 0; font: 400 clamp(21px, 1.9vw, 27px)/1.2 var(--display); text-decoration: underline transparent; text-underline-offset: 6px; transition: text-decoration-color .15s ease-out, color .15s ease-out; }
+@media (hover: hover) { .for-list a:hover, .for-proof a:hover u { color: var(--honey); text-decoration-color: currentColor; } }
+.for-start { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 40px clamp(40px, 6vw, 90px); align-items: start; }
+.for-dm h3 { margin: 0; font: 400 30px/1.1 var(--display); }
+.for-dm p { max-width: 42ch; margin: 16px 0 0; color: var(--muted); line-height: 1.55; }
+.for-dm a { color: var(--text); font-weight: 600; text-underline-offset: 4px; }
+
+@media (max-width: 860px) {
+  .for-hero, .for-start, .for-proof, .for-proof.n1 { grid-template-columns: minmax(0, 1fr); }
+  .for-hero:has(.for-pick) .for-pick { grid-row: 2; }
+  .for-fig { width: min(100%, 320px); margin-inline: auto; }
+  .for-qa div, .for-fit { grid-template-columns: minmax(0, 1fr); }
+  .for-fit { gap: 26px; }
+  .for-list { columns: 1; }
+  .for-act .btn { flex: 1 1 100%; justify-content: center; }
+  .for-proof a { grid-template-columns: minmax(0, 42%) minmax(0, 1fr); gap: 20px; }
+  .for-pt b { font-size: 25px; }
+}
